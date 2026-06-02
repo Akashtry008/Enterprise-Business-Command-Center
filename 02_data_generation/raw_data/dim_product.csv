@@ -1,0 +1,191 @@
+Product_ID,Product_Name,SKU,Category,Sub_Category,Brand,Unit_Price,Unit_Cost,Supplier_Lead_Days,Is_Active
+1,Laptops Model A-760,SKU-00001,Electronics,Laptops,GlobalPro,1364.79,608.43,17,True
+2,Laptops Model B-569,SKU-00002,Electronics,Laptops,Apex,3771.73,1604.46,21,True
+3,Laptops Model C-371,SKU-00003,Electronics,Laptops,CoreTech,412.64,195.84,14,True
+4,Tablets Model A-953,SKU-00004,Electronics,Tablets,Apex,1879.16,855.42,12,True
+5,Tablets Model B-108,SKU-00005,Electronics,Tablets,Vantage,4936.8,3104.71,20,True
+6,Tablets Model C-237,SKU-00006,Electronics,Tablets,GlobalPro,3333.77,2429.07,6,True
+7,Smartphones Model A-834,SKU-00007,Electronics,Smartphones,GlobalPro,1398.12,855.22,9,True
+8,Smartphones Model B-357,SKU-00008,Electronics,Smartphones,Nexus,4271.92,2464.44,5,True
+9,Smartphones Model C-441,SKU-00009,Electronics,Smartphones,CoreTech,4155.27,1726.23,11,True
+10,Monitors Model A-109,SKU-00010,Electronics,Monitors,Nexus,2780.82,1528.59,5,True
+11,Monitors Model B-136,SKU-00011,Electronics,Monitors,GlobalPro,3470.55,1569.28,21,True
+12,Monitors Model C-473,SKU-00012,Electronics,Monitors,Nexus,2177.44,902.85,14,True
+13,Monitors Model D-898,SKU-00013,Electronics,Monitors,Apex,1285.17,560.31,16,True
+14,Monitors Model E-342,SKU-00014,Electronics,Monitors,CoreTech,3759.91,2722.24,8,True
+15,Printers Model A-901,SKU-00015,Electronics,Printers,PrimeLine,937.84,678.59,10,True
+16,Printers Model B-993,SKU-00016,Electronics,Printers,Nexus,3947.5,1728.35,18,True
+17,Networking Model A-992,SKU-00017,Electronics,Networking,CoreTech,1780.81,1223.75,10,False
+18,Networking Model B-985,SKU-00018,Electronics,Networking,Nexus,1005.99,517.98,11,True
+19,Networking Model C-963,SKU-00019,Electronics,Networking,Apex,2571.56,1640.22,13,True
+20,Networking Model D-282,SKU-00020,Electronics,Networking,Apex,620.94,459.27,11,False
+21,Networking Model E-905,SKU-00021,Electronics,Networking,GlobalPro,3003.03,1564.55,16,True
+22,Accessories Model A-360,SKU-00022,Electronics,Accessories,Nexus,1956.72,1177.57,16,False
+23,Accessories Model B-836,SKU-00023,Electronics,Accessories,Vantage,4631.6,2725.5,9,True
+24,ERP Systems Model A-738,SKU-00024,Software,ERP Systems,GlobalPro,4746.93,3428.56,6,True
+25,ERP Systems Model B-518,SKU-00025,Software,ERP Systems,GlobalPro,1536.6,780.98,15,True
+26,CRM Software Model A-488,SKU-00026,Software,CRM Software,Vantage,999.61,632.48,8,True
+27,CRM Software Model B-100,SKU-00027,Software,CRM Software,GlobalPro,1539.7,911.16,12,True
+28,CRM Software Model C-429,SKU-00028,Software,CRM Software,PrimeLine,3939.51,2412.29,17,True
+29,Analytics Tools Model A-915,SKU-00029,Software,Analytics Tools,Vantage,2580.31,1748.95,8,True
+30,Analytics Tools Model B-734,SKU-00030,Software,Analytics Tools,GlobalPro,1454.74,919.9,5,True
+31,Analytics Tools Model C-330,SKU-00031,Software,Analytics Tools,CoreTech,3768.13,2394.57,7,False
+32,Security Suite Model A-886,SKU-00032,Software,Security Suite,Nexus,4920.48,3020.91,17,True
+33,Security Suite Model B-813,SKU-00033,Software,Security Suite,PrimeLine,3167.34,1482.48,18,True
+34,Security Suite Model C-868,SKU-00034,Software,Security Suite,Nexus,780.48,500.03,16,True
+35,Cloud Licenses Model A-968,SKU-00035,Software,Cloud Licenses,Nexus,298.58,145.47,17,True
+36,Cloud Licenses Model B-672,SKU-00036,Software,Cloud Licenses,Apex,2349.98,1376.84,13,True
+37,Cloud Licenses Model C-836,SKU-00037,Software,Cloud Licenses,Apex,4462.56,2741.92,16,True
+38,Cloud Licenses Model D-861,SKU-00038,Software,Cloud Licenses,PrimeLine,2761.97,1972.11,17,True
+39,Cloud Licenses Model E-884,SKU-00039,Software,Cloud Licenses,Apex,1273.84,793.83,18,True
+40,Machinery Model A-340,SKU-00040,Industrial,Machinery,GlobalPro,2227.37,1447.21,13,True
+41,Machinery Model B-336,SKU-00041,Industrial,Machinery,PrimeLine,2723.75,1221.41,7,True
+42,Machinery Model C-655,SKU-00042,Industrial,Machinery,PrimeLine,367.93,199.66,16,True
+43,Machinery Model D-888,SKU-00043,Industrial,Machinery,Apex,4172.81,2237.95,3,True
+44,Safety Equipment Model A-405,SKU-00044,Industrial,Safety Equipment,PrimeLine,2411.05,1759.97,16,True
+45,Safety Equipment Model B-325,SKU-00045,Industrial,Safety Equipment,PrimeLine,3686.44,2506.61,10,True
+46,Safety Equipment Model C-784,SKU-00046,Industrial,Safety Equipment,Vantage,2453.93,1315.55,15,True
+47,Safety Equipment Model D-737,SKU-00047,Industrial,Safety Equipment,Apex,4210.5,3039.31,3,True
+48,Safety Equipment Model E-185,SKU-00048,Industrial,Safety Equipment,Vantage,2979.87,1883.43,16,True
+49,Tools Model A-435,SKU-00049,Industrial,Tools,CoreTech,949.56,466.29,17,True
+50,Tools Model B-870,SKU-00050,Industrial,Tools,PrimeLine,3818.09,2033.87,11,True
+51,Tools Model C-153,SKU-00051,Industrial,Tools,GlobalPro,2378.02,1574.63,10,True
+52,Tools Model D-872,SKU-00052,Industrial,Tools,Nexus,3917.1,2460.39,10,True
+53,Tools Model E-229,SKU-00053,Industrial,Tools,PrimeLine,150.88,68.4,6,True
+54,Sensors Model A-477,SKU-00054,Industrial,Sensors,CoreTech,2351.92,1151.7,6,True
+55,Sensors Model B-692,SKU-00055,Industrial,Sensors,Nexus,860.64,437.95,12,True
+56,Sensors Model C-832,SKU-00056,Industrial,Sensors,CoreTech,4544.73,2414.88,5,True
+57,Automation Components Model A-970,SKU-00057,Industrial,Automation Components,Vantage,554.41,371.66,6,True
+58,Automation Components Model B-645,SKU-00058,Industrial,Automation Components,PrimeLine,2851.37,1181.53,14,True
+59,Automation Components Model C-530,SKU-00059,Industrial,Automation Components,PrimeLine,3255.34,1316.55,6,True
+60,Furniture Model A-824,SKU-00060,Office Supplies,Furniture,CoreTech,3196.15,2205.5,16,True
+61,Furniture Model B-730,SKU-00061,Office Supplies,Furniture,Apex,2632.65,1652.41,18,True
+62,Furniture Model C-430,SKU-00062,Office Supplies,Furniture,CoreTech,4137.39,2512.91,5,True
+63,Furniture Model D-683,SKU-00063,Office Supplies,Furniture,Apex,2281.47,1511.85,15,True
+64,Stationery Model A-317,SKU-00064,Office Supplies,Stationery,GlobalPro,4262.22,1976.15,11,True
+65,Stationery Model B-382,SKU-00065,Office Supplies,Stationery,Apex,4407.58,2844.72,3,True
+66,Stationery Model C-516,SKU-00066,Office Supplies,Stationery,PrimeLine,995.73,482.41,20,True
+67,Stationery Model D-602,SKU-00067,Office Supplies,Stationery,PrimeLine,3468.52,2171.52,3,True
+68,Stationery Model E-413,SKU-00068,Office Supplies,Stationery,Vantage,1146.9,736.45,21,True
+69,Printing Model A-438,SKU-00069,Office Supplies,Printing,GlobalPro,2156.24,1425.44,17,True
+70,Printing Model B-297,SKU-00070,Office Supplies,Printing,GlobalPro,1294.45,572.44,6,True
+71,Printing Model C-296,SKU-00071,Office Supplies,Printing,CoreTech,4756.84,3051.79,18,True
+72,Printing Model D-711,SKU-00072,Office Supplies,Printing,GlobalPro,2968.46,1977.21,6,True
+73,Storage Model A-114,SKU-00073,Office Supplies,Storage,Vantage,1176.04,544.28,20,True
+74,Storage Model B-399,SKU-00074,Office Supplies,Storage,Vantage,275.3,115.37,7,True
+75,Storage Model C-112,SKU-00075,Office Supplies,Storage,Apex,3776.32,1646.12,12,True
+76,Storage Model D-152,SKU-00076,Office Supplies,Storage,GlobalPro,2230.32,1036.04,18,True
+77,Ergonomics Model A-744,SKU-00077,Office Supplies,Ergonomics,Vantage,2033.5,866.13,4,True
+78,Ergonomics Model B-187,SKU-00078,Office Supplies,Ergonomics,CoreTech,4065.15,2976.48,6,True
+79,Medical Devices Model A-331,SKU-00079,Healthcare,Medical Devices,Apex,3051.27,2064.98,15,True
+80,Medical Devices Model B-539,SKU-00080,Healthcare,Medical Devices,GlobalPro,2241.47,1571.4,21,True
+81,Medical Devices Model C-881,SKU-00081,Healthcare,Medical Devices,CoreTech,3067.67,2021.69,9,True
+82,Medical Devices Model D-665,SKU-00082,Healthcare,Medical Devices,Nexus,451.88,218.69,8,False
+83,Medical Devices Model E-398,SKU-00083,Healthcare,Medical Devices,Nexus,2279.99,1385.86,10,True
+84,Diagnostics Model A-803,SKU-00084,Healthcare,Diagnostics,CoreTech,3529.79,1972.84,11,True
+85,Diagnostics Model B-302,SKU-00085,Healthcare,Diagnostics,PrimeLine,3144.04,1985.19,6,True
+86,Diagnostics Model C-946,SKU-00086,Healthcare,Diagnostics,CoreTech,3255.79,2337.47,5,True
+87,Diagnostics Model D-944,SKU-00087,Healthcare,Diagnostics,Apex,3973.51,2416.95,12,True
+88,PPE Model A-378,SKU-00088,Healthcare,PPE,Apex,3458.96,2230.71,20,True
+89,PPE Model B-542,SKU-00089,Healthcare,PPE,Vantage,448.19,185.53,13,True
+90,PPE Model C-790,SKU-00090,Healthcare,PPE,Apex,178.03,85.48,21,True
+91,PPE Model D-375,SKU-00091,Healthcare,PPE,Apex,4997.88,3175.15,4,True
+92,PPE Model E-552,SKU-00092,Healthcare,PPE,GlobalPro,917.19,533.47,8,True
+93,Pharmaceuticals Model A-193,SKU-00093,Healthcare,Pharmaceuticals,PrimeLine,3192.18,1826.26,14,True
+94,Pharmaceuticals Model B-264,SKU-00094,Healthcare,Pharmaceuticals,GlobalPro,1639.24,715.71,16,True
+95,Pharmaceuticals Model C-933,SKU-00095,Healthcare,Pharmaceuticals,Apex,1476.68,1079.18,4,True
+96,Pharmaceuticals Model D-891,SKU-00096,Healthcare,Pharmaceuticals,PrimeLine,1606.86,824.55,19,True
+97,Pharmaceuticals Model E-573,SKU-00097,Healthcare,Pharmaceuticals,PrimeLine,55.7,39.23,4,True
+98,Lab Equipment Model A-552,SKU-00098,Healthcare,Lab Equipment,Nexus,3132.04,1799.27,9,True
+99,Lab Equipment Model B-815,SKU-00099,Healthcare,Lab Equipment,PrimeLine,698.52,349.83,6,False
+100,Lab Equipment Model C-826,SKU-00100,Healthcare,Lab Equipment,CoreTech,3168.61,2153.89,12,True
+101,Lab Equipment Model D-961,SKU-00101,Healthcare,Lab Equipment,Nexus,2783.64,1204.27,17,True
+102,Packaging Model A-621,SKU-00102,Logistics,Packaging,Vantage,2516.96,1638.07,11,True
+103,Packaging Model B-567,SKU-00103,Logistics,Packaging,Apex,2438.37,1378.35,7,True
+104,Packaging Model C-239,SKU-00104,Logistics,Packaging,Nexus,4613.25,2665.92,11,True
+105,Pallets Model A-373,SKU-00105,Logistics,Pallets,Nexus,1732.38,1170.57,12,True
+106,Pallets Model B-775,SKU-00106,Logistics,Pallets,PrimeLine,4195.51,2529.78,7,True
+107,Pallets Model C-881,SKU-00107,Logistics,Pallets,Apex,2447.49,1263.77,15,True
+108,Pallets Model D-814,SKU-00108,Logistics,Pallets,CoreTech,1642.8,765.59,21,True
+109,Pallets Model E-425,SKU-00109,Logistics,Pallets,Vantage,4287.26,2331.29,18,True
+110,Labels Model A-940,SKU-00110,Logistics,Labels,Vantage,1961.09,1239.98,7,True
+111,Labels Model B-704,SKU-00111,Logistics,Labels,GlobalPro,233.25,134.31,6,True
+112,Labels Model C-567,SKU-00112,Logistics,Labels,Nexus,2229.52,1302.22,7,True
+113,Labels Model D-580,SKU-00113,Logistics,Labels,GlobalPro,3291.17,1494.28,13,True
+114,Labels Model E-436,SKU-00114,Logistics,Labels,Vantage,2017.54,863.73,20,True
+115,Tracking Devices Model A-599,SKU-00115,Logistics,Tracking Devices,Apex,3152.66,2240.29,4,True
+116,Tracking Devices Model B-394,SKU-00116,Logistics,Tracking Devices,CoreTech,1212.11,775.19,5,True
+117,Tracking Devices Model C-993,SKU-00117,Logistics,Tracking Devices,Nexus,537.29,334.09,17,True
+118,Tracking Devices Model D-432,SKU-00118,Logistics,Tracking Devices,Nexus,1532.36,628.47,12,True
+119,Containers Model A-679,SKU-00119,Logistics,Containers,Vantage,770.57,451.48,8,True
+120,Containers Model B-734,SKU-00120,Logistics,Containers,Vantage,440.89,310.74,10,True
+121,Containers Model C-753,SKU-00121,Logistics,Containers,GlobalPro,2936.63,1413.3,17,True
+122,Containers Model D-394,SKU-00122,Logistics,Containers,Vantage,96.52,65.79,20,True
+123,Containers Model E-701,SKU-00123,Logistics,Containers,GlobalPro,2236.56,1165.13,16,True
+124,Solar Panels Model A-493,SKU-00124,Energy,Solar Panels,PrimeLine,4234.25,1988.94,6,True
+125,Solar Panels Model B-816,SKU-00125,Energy,Solar Panels,GlobalPro,2881.02,1732.02,3,True
+126,Solar Panels Model C-679,SKU-00126,Energy,Solar Panels,Vantage,3308.24,1641.11,4,True
+127,Solar Panels Model D-393,SKU-00127,Energy,Solar Panels,CoreTech,3738.6,2585.22,14,True
+128,Solar Panels Model E-873,SKU-00128,Energy,Solar Panels,Vantage,991.15,483.4,7,True
+129,Batteries Model A-693,SKU-00129,Energy,Batteries,GlobalPro,1579.22,875.34,7,True
+130,Batteries Model B-279,SKU-00130,Energy,Batteries,CoreTech,1510.8,999.57,7,True
+131,UPS Systems Model A-950,SKU-00131,Energy,UPS Systems,CoreTech,2677.72,1927.21,11,True
+132,UPS Systems Model B-402,SKU-00132,Energy,UPS Systems,Vantage,4723.73,3488.87,13,True
+133,UPS Systems Model C-872,SKU-00133,Energy,UPS Systems,CoreTech,2368.24,1009.71,15,True
+134,UPS Systems Model D-909,SKU-00134,Energy,UPS Systems,PrimeLine,4032.71,2129.36,3,True
+135,Generators Model A-788,SKU-00135,Energy,Generators,GlobalPro,2301.19,1462.38,21,True
+136,Generators Model B-791,SKU-00136,Energy,Generators,CoreTech,3210.82,1701.79,18,False
+137,Smart Meters Model A-164,SKU-00137,Energy,Smart Meters,Vantage,4580.52,2187.1,17,True
+138,Smart Meters Model B-243,SKU-00138,Energy,Smart Meters,Nexus,1545.84,839.24,4,True
+139,Smart Meters Model C-650,SKU-00139,Energy,Smart Meters,CoreTech,2488.49,1080.05,15,True
+140,Smart Meters Model D-653,SKU-00140,Energy,Smart Meters,PrimeLine,3368.91,2223.81,21,True
+141,Processed Foods Model A-953,SKU-00141,Food & Beverage,Processed Foods,PrimeLine,4432.8,2789.22,16,True
+142,Processed Foods Model B-322,SKU-00142,Food & Beverage,Processed Foods,PrimeLine,1434.71,920.51,17,True
+143,Processed Foods Model C-802,SKU-00143,Food & Beverage,Processed Foods,GlobalPro,4284.48,1862.78,20,True
+144,Beverages Model A-225,SKU-00144,Food & Beverage,Beverages,PrimeLine,349.72,173.66,5,True
+145,Beverages Model B-121,SKU-00145,Food & Beverage,Beverages,Nexus,3226.44,1964.91,13,True
+146,Beverages Model C-170,SKU-00146,Food & Beverage,Beverages,Apex,673.32,402.38,9,True
+147,Beverages Model D-892,SKU-00147,Food & Beverage,Beverages,CoreTech,4074.61,1962.13,3,True
+148,Snacks Model A-917,SKU-00148,Food & Beverage,Snacks,CoreTech,4938.26,2909.01,6,True
+149,Snacks Model B-908,SKU-00149,Food & Beverage,Snacks,CoreTech,177.61,71.97,21,True
+150,Snacks Model C-859,SKU-00150,Food & Beverage,Snacks,PrimeLine,912.52,381.74,19,True
+151,Dairy Model A-625,SKU-00151,Food & Beverage,Dairy,Apex,2407.42,1618.52,6,True
+152,Dairy Model B-844,SKU-00152,Food & Beverage,Dairy,Vantage,1146.67,705.53,19,True
+153,Grains Model A-511,SKU-00153,Food & Beverage,Grains,PrimeLine,351.09,199.29,6,True
+154,Grains Model B-182,SKU-00154,Food & Beverage,Grains,GlobalPro,4553.02,1938.32,7,True
+155,Corporate Wear Model A-829,SKU-00155,Apparel,Corporate Wear,GlobalPro,3140.37,1899.54,15,True
+156,Corporate Wear Model B-719,SKU-00156,Apparel,Corporate Wear,PrimeLine,2676.26,1495.5,6,True
+157,Corporate Wear Model C-998,SKU-00157,Apparel,Corporate Wear,Apex,616.35,387.78,9,True
+158,Corporate Wear Model D-947,SKU-00158,Apparel,Corporate Wear,PrimeLine,4446.05,2422.36,15,True
+159,Safety Wear Model A-361,SKU-00159,Apparel,Safety Wear,GlobalPro,1597.11,813.54,7,True
+160,Safety Wear Model B-187,SKU-00160,Apparel,Safety Wear,Nexus,2397.63,1035.61,16,True
+161,Footwear Model A-700,SKU-00161,Apparel,Footwear,Apex,4068.26,2419.52,20,True
+162,Footwear Model B-781,SKU-00162,Apparel,Footwear,PrimeLine,655.04,343.08,4,True
+163,Footwear Model C-691,SKU-00163,Apparel,Footwear,Apex,3022.03,1580.75,9,True
+164,Footwear Model D-458,SKU-00164,Apparel,Footwear,Apex,2436.84,1697.37,14,True
+165,Accessories Model A-965,SKU-00165,Apparel,Accessories,Apex,2891.8,1973.73,20,False
+166,Accessories Model B-373,SKU-00166,Apparel,Accessories,Nexus,4648.97,3209.24,8,True
+167,Accessories Model C-459,SKU-00167,Apparel,Accessories,Nexus,3823.93,2762.94,8,True
+168,Accessories Model D-245,SKU-00168,Apparel,Accessories,Vantage,2853.29,1541.56,3,True
+169,Uniforms Model A-261,SKU-00169,Apparel,Uniforms,GlobalPro,1912.16,1068.47,12,True
+170,Uniforms Model B-186,SKU-00170,Apparel,Uniforms,Nexus,3895.34,2331.98,7,True
+171,Uniforms Model C-378,SKU-00171,Apparel,Uniforms,PrimeLine,3108.3,1976.53,16,True
+172,Cleaning Agents Model A-624,SKU-00172,Chemicals,Cleaning Agents,Nexus,2100.21,998.54,14,True
+173,Cleaning Agents Model B-598,SKU-00173,Chemicals,Cleaning Agents,Apex,1452.07,925.65,12,False
+174,Cleaning Agents Model C-107,SKU-00174,Chemicals,Cleaning Agents,CoreTech,2006.55,1223.52,12,True
+175,Cleaning Agents Model D-396,SKU-00175,Chemicals,Cleaning Agents,GlobalPro,3848.38,2568.63,6,False
+176,Cleaning Agents Model E-489,SKU-00176,Chemicals,Cleaning Agents,Apex,3747.72,1729.55,10,True
+177,Industrial Chemicals Model A-143,SKU-00177,Chemicals,Industrial Chemicals,PrimeLine,406.77,285.4,3,True
+178,Industrial Chemicals Model B-539,SKU-00178,Chemicals,Industrial Chemicals,Apex,435.42,221.88,15,True
+179,Industrial Chemicals Model C-121,SKU-00179,Chemicals,Industrial Chemicals,GlobalPro,2117.59,932.4,8,True
+180,Industrial Chemicals Model D-470,SKU-00180,Chemicals,Industrial Chemicals,Nexus,3109.72,2149.47,16,True
+181,Adhesives Model A-180,SKU-00181,Chemicals,Adhesives,PrimeLine,2206.6,1191.91,12,True
+182,Adhesives Model B-178,SKU-00182,Chemicals,Adhesives,Apex,1146.78,771.43,6,True
+183,Adhesives Model C-459,SKU-00183,Chemicals,Adhesives,Vantage,1009.82,678.28,7,True
+184,Lubricants Model A-256,SKU-00184,Chemicals,Lubricants,Vantage,1317.04,606.79,5,True
+185,Lubricants Model B-872,SKU-00185,Chemicals,Lubricants,Apex,3875.6,2220.49,21,True
+186,Lubricants Model C-750,SKU-00186,Chemicals,Lubricants,Apex,4624.56,2763.51,13,True
+187,Coatings Model A-552,SKU-00187,Chemicals,Coatings,Vantage,797.24,337.95,12,True
+188,Coatings Model B-175,SKU-00188,Chemicals,Coatings,GlobalPro,2977.53,1557.78,17,True
+189,Coatings Model C-178,SKU-00189,Chemicals,Coatings,Vantage,331.61,229.17,5,True
+190,Coatings Model D-667,SKU-00190,Chemicals,Coatings,Vantage,2559.99,1438.58,4,True

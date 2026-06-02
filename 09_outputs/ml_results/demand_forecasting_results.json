@@ -1,0 +1,33 @@
+{
+  "task": "Demand Forecasting",
+  "target": "Units_Dispatched",
+  "models": [
+    {
+      "model": "Random Forest Regressor",
+      "MAE": 98.8672,
+      "RMSE": 115.1357,
+      "R2": -0.0454
+    },
+    {
+      "model": "XGBoost Regressor",
+      "MAE": 100.9314,
+      "RMSE": 120.2304,
+      "R2": -0.14
+    }
+  ],
+  "feature_importance": {
+    "Units_Received": 0.1608,
+    "Reorder_Level": 0.1571,
+    "Stock_Level": 0.1558,
+    "Days_On_Hand": 0.1508,
+    "Product_ID": 0.1353,
+    "Warehouse_ID": 0.0805,
+    "Month": 0.0594,
+    "Year": 0.0429,
+    "Category": 0.0429,
+    "Quarter": 0.0144,
+    "Max_Stock_Level": 0.0
+  },
+  "best_model": "Random Forest Regressor",
+  "reorder_suggestions_count": 106
+}

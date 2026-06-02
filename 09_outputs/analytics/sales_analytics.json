@@ -1,0 +1,976 @@
+{
+  "revenue_by_year": [
+    {
+      "Year": 2020,
+      "Revenue": 366121810.05,
+      "Cost": 228276675.77,
+      "Profit": 137845134.28,
+      "Orders": 6194,
+      "Profit_Margin_Pct": 37.65
+    },
+    {
+      "Year": 2021,
+      "Revenue": 379383881.54,
+      "Cost": 235798487.99,
+      "Profit": 143585393.56,
+      "Orders": 6393,
+      "Profit_Margin_Pct": 37.85
+    },
+    {
+      "Year": 2022,
+      "Revenue": 369817603.98,
+      "Cost": 230601040.12,
+      "Profit": 139216563.86,
+      "Orders": 6277,
+      "Profit_Margin_Pct": 37.64
+    },
+    {
+      "Year": 2023,
+      "Revenue": 360756876.06,
+      "Cost": 224336342.66,
+      "Profit": 136420533.4,
+      "Orders": 6246,
+      "Profit_Margin_Pct": 37.82
+    },
+    {
+      "Year": 2024,
+      "Revenue": 370305457.09,
+      "Cost": 228575969.92,
+      "Profit": 141729487.17,
+      "Orders": 6340,
+      "Profit_Margin_Pct": 38.27
+    }
+  ],
+  "revenue_by_quarter": [
+    {
+      "Year": 2020,
+      "Quarter": 1,
+      "Revenue": 89176471.1,
+      "Profit": 33457847.32
+    },
+    {
+      "Year": 2020,
+      "Quarter": 2,
+      "Revenue": 91486817.32,
+      "Profit": 34706976.34
+    },
+    {
+      "Year": 2020,
+      "Quarter": 3,
+      "Revenue": 93481926.28,
+      "Profit": 35126683.92
+    },
+    {
+      "Year": 2020,
+      "Quarter": 4,
+      "Revenue": 91976595.36,
+      "Profit": 34553626.7
+    },
+    {
+      "Year": 2021,
+      "Quarter": 1,
+      "Revenue": 96206182.98,
+      "Profit": 36586534.43
+    },
+    {
+      "Year": 2021,
+      "Quarter": 2,
+      "Revenue": 95415256.76,
+      "Profit": 36101311.52
+    },
+    {
+      "Year": 2021,
+      "Quarter": 3,
+      "Revenue": 94303781.76,
+      "Profit": 35710869.76
+    },
+    {
+      "Year": 2021,
+      "Quarter": 4,
+      "Revenue": 93458660.04,
+      "Profit": 35186677.84
+    },
+    {
+      "Year": 2022,
+      "Quarter": 1,
+      "Revenue": 92737863.91,
+      "Profit": 34887251.02
+    },
+    {
+      "Year": 2022,
+      "Quarter": 2,
+      "Revenue": 90505524.03,
+      "Profit": 33988748.53
+    },
+    {
+      "Year": 2022,
+      "Quarter": 3,
+      "Revenue": 95344014.78,
+      "Profit": 36099805.05
+    },
+    {
+      "Year": 2022,
+      "Quarter": 4,
+      "Revenue": 91230201.26,
+      "Profit": 34240759.26
+    },
+    {
+      "Year": 2023,
+      "Quarter": 1,
+      "Revenue": 88011738.26,
+      "Profit": 33279038.8
+    },
+    {
+      "Year": 2023,
+      "Quarter": 2,
+      "Revenue": 88769420.04,
+      "Profit": 33778773.12
+    },
+    {
+      "Year": 2023,
+      "Quarter": 3,
+      "Revenue": 92671785.75,
+      "Profit": 35057759.43
+    },
+    {
+      "Year": 2023,
+      "Quarter": 4,
+      "Revenue": 91303932.02,
+      "Profit": 34304962.06
+    },
+    {
+      "Year": 2024,
+      "Quarter": 1,
+      "Revenue": 93074529.46,
+      "Profit": 35374792.2
+    },
+    {
+      "Year": 2024,
+      "Quarter": 2,
+      "Revenue": 89167293.52,
+      "Profit": 34225459.86
+    },
+    {
+      "Year": 2024,
+      "Quarter": 3,
+      "Revenue": 95029465.41,
+      "Profit": 36140173.74
+    },
+    {
+      "Year": 2024,
+      "Quarter": 4,
+      "Revenue": 93034168.7,
+      "Profit": 35989061.37
+    }
+  ],
+  "revenue_by_month": [
+    {
+      "Year": 2020,
+      "Month": 1,
+      "Month_Name": "January",
+      "Revenue": 31574791.85,
+      "Orders": 552
+    },
+    {
+      "Year": 2020,
+      "Month": 2,
+      "Month_Name": "February",
+      "Revenue": 25633236.23,
+      "Orders": 456
+    },
+    {
+      "Year": 2020,
+      "Month": 3,
+      "Month_Name": "March",
+      "Revenue": 31968443.02,
+      "Orders": 522
+    },
+    {
+      "Year": 2020,
+      "Month": 4,
+      "Month_Name": "April",
+      "Revenue": 30244458.0,
+      "Orders": 511
+    },
+    {
+      "Year": 2020,
+      "Month": 5,
+      "Month_Name": "May",
+      "Revenue": 30719578.64,
+      "Orders": 534
+    },
+    {
+      "Year": 2020,
+      "Month": 6,
+      "Month_Name": "June",
+      "Revenue": 30522780.68,
+      "Orders": 521
+    },
+    {
+      "Year": 2020,
+      "Month": 7,
+      "Month_Name": "July",
+      "Revenue": 29106443.4,
+      "Orders": 505
+    },
+    {
+      "Year": 2020,
+      "Month": 8,
+      "Month_Name": "August",
+      "Revenue": 34932868.48,
+      "Orders": 575
+    },
+    {
+      "Year": 2020,
+      "Month": 9,
+      "Month_Name": "September",
+      "Revenue": 29442614.39,
+      "Orders": 490
+    },
+    {
+      "Year": 2020,
+      "Month": 10,
+      "Month_Name": "October",
+      "Revenue": 30860867.26,
+      "Orders": 535
+    },
+    {
+      "Year": 2020,
+      "Month": 11,
+      "Month_Name": "November",
+      "Revenue": 31024345.54,
+      "Orders": 492
+    },
+    {
+      "Year": 2020,
+      "Month": 12,
+      "Month_Name": "December",
+      "Revenue": 30091382.56,
+      "Orders": 501
+    },
+    {
+      "Year": 2021,
+      "Month": 1,
+      "Month_Name": "January",
+      "Revenue": 34155895.84,
+      "Orders": 553
+    },
+    {
+      "Year": 2021,
+      "Month": 2,
+      "Month_Name": "February",
+      "Revenue": 29231862.35,
+      "Orders": 485
+    },
+    {
+      "Year": 2021,
+      "Month": 3,
+      "Month_Name": "March",
+      "Revenue": 32818424.8,
+      "Orders": 546
+    },
+    {
+      "Year": 2021,
+      "Month": 4,
+      "Month_Name": "April",
+      "Revenue": 32555273.29,
+      "Orders": 553
+    },
+    {
+      "Year": 2021,
+      "Month": 5,
+      "Month_Name": "May",
+      "Revenue": 32156712.15,
+      "Orders": 564
+    },
+    {
+      "Year": 2021,
+      "Month": 6,
+      "Month_Name": "June",
+      "Revenue": 30703271.32,
+      "Orders": 526
+    },
+    {
+      "Year": 2021,
+      "Month": 7,
+      "Month_Name": "July",
+      "Revenue": 32419494.4,
+      "Orders": 555
+    },
+    {
+      "Year": 2021,
+      "Month": 8,
+      "Month_Name": "August",
+      "Revenue": 30551385.84,
+      "Orders": 523
+    },
+    {
+      "Year": 2021,
+      "Month": 9,
+      "Month_Name": "September",
+      "Revenue": 31332901.53,
+      "Orders": 537
+    },
+    {
+      "Year": 2021,
+      "Month": 10,
+      "Month_Name": "October",
+      "Revenue": 31714923.75,
+      "Orders": 540
+    },
+    {
+      "Year": 2021,
+      "Month": 11,
+      "Month_Name": "November",
+      "Revenue": 29750916.87,
+      "Orders": 495
+    },
+    {
+      "Year": 2021,
+      "Month": 12,
+      "Month_Name": "December",
+      "Revenue": 31992819.42,
+      "Orders": 516
+    },
+    {
+      "Year": 2022,
+      "Month": 1,
+      "Month_Name": "January",
+      "Revenue": 33309812.18,
+      "Orders": 554
+    },
+    {
+      "Year": 2022,
+      "Month": 2,
+      "Month_Name": "February",
+      "Revenue": 28486403.62,
+      "Orders": 475
+    },
+    {
+      "Year": 2022,
+      "Month": 3,
+      "Month_Name": "March",
+      "Revenue": 30941648.1,
+      "Orders": 525
+    },
+    {
+      "Year": 2022,
+      "Month": 4,
+      "Month_Name": "April",
+      "Revenue": 28612125.15,
+      "Orders": 503
+    },
+    {
+      "Year": 2022,
+      "Month": 5,
+      "Month_Name": "May",
+      "Revenue": 31715191.18,
+      "Orders": 555
+    },
+    {
+      "Year": 2022,
+      "Month": 6,
+      "Month_Name": "June",
+      "Revenue": 30178207.69,
+      "Orders": 493
+    },
+    {
+      "Year": 2022,
+      "Month": 7,
+      "Month_Name": "July",
+      "Revenue": 32143034.38,
+      "Orders": 509
+    },
+    {
+      "Year": 2022,
+      "Month": 8,
+      "Month_Name": "August",
+      "Revenue": 30065738.99,
+      "Orders": 532
+    },
+    {
+      "Year": 2022,
+      "Month": 9,
+      "Month_Name": "September",
+      "Revenue": 33135241.41,
+      "Orders": 566
+    },
+    {
+      "Year": 2022,
+      "Month": 10,
+      "Month_Name": "October",
+      "Revenue": 30935046.96,
+      "Orders": 538
+    },
+    {
+      "Year": 2022,
+      "Month": 11,
+      "Month_Name": "November",
+      "Revenue": 28878445.61,
+      "Orders": 493
+    },
+    {
+      "Year": 2022,
+      "Month": 12,
+      "Month_Name": "December",
+      "Revenue": 31416708.7,
+      "Orders": 534
+    },
+    {
+      "Year": 2023,
+      "Month": 1,
+      "Month_Name": "January",
+      "Revenue": 31704369.21,
+      "Orders": 551
+    },
+    {
+      "Year": 2023,
+      "Month": 2,
+      "Month_Name": "February",
+      "Revenue": 27491234.47,
+      "Orders": 478
+    },
+    {
+      "Year": 2023,
+      "Month": 3,
+      "Month_Name": "March",
+      "Revenue": 28816134.58,
+      "Orders": 517
+    },
+    {
+      "Year": 2023,
+      "Month": 4,
+      "Month_Name": "April",
+      "Revenue": 27319045.3,
+      "Orders": 492
+    },
+    {
+      "Year": 2023,
+      "Month": 5,
+      "Month_Name": "May",
+      "Revenue": 29749147.29,
+      "Orders": 493
+    },
+    {
+      "Year": 2023,
+      "Month": 6,
+      "Month_Name": "June",
+      "Revenue": 31701227.45,
+      "Orders": 527
+    },
+    {
+      "Year": 2023,
+      "Month": 7,
+      "Month_Name": "July",
+      "Revenue": 32040569.04,
+      "Orders": 558
+    },
+    {
+      "Year": 2023,
+      "Month": 8,
+      "Month_Name": "August",
+      "Revenue": 30826660.92,
+      "Orders": 512
+    },
+    {
+      "Year": 2023,
+      "Month": 9,
+      "Month_Name": "September",
+      "Revenue": 29804555.79,
+      "Orders": 497
+    },
+    {
+      "Year": 2023,
+      "Month": 10,
+      "Month_Name": "October",
+      "Revenue": 31426493.7,
+      "Orders": 546
+    },
+    {
+      "Year": 2023,
+      "Month": 11,
+      "Month_Name": "November",
+      "Revenue": 29767807.47,
+      "Orders": 540
+    },
+    {
+      "Year": 2023,
+      "Month": 12,
+      "Month_Name": "December",
+      "Revenue": 30109630.86,
+      "Orders": 535
+    },
+    {
+      "Year": 2024,
+      "Month": 1,
+      "Month_Name": "January",
+      "Revenue": 32379883.96,
+      "Orders": 576
+    },
+    {
+      "Year": 2024,
+      "Month": 2,
+      "Month_Name": "February",
+      "Revenue": 30533211.0,
+      "Orders": 511
+    },
+    {
+      "Year": 2024,
+      "Month": 3,
+      "Month_Name": "March",
+      "Revenue": 30161434.51,
+      "Orders": 523
+    },
+    {
+      "Year": 2024,
+      "Month": 4,
+      "Month_Name": "April",
+      "Revenue": 29605119.13,
+      "Orders": 514
+    },
+    {
+      "Year": 2024,
+      "Month": 5,
+      "Month_Name": "May",
+      "Revenue": 30203494.08,
+      "Orders": 536
+    },
+    {
+      "Year": 2024,
+      "Month": 6,
+      "Month_Name": "June",
+      "Revenue": 29358680.3,
+      "Orders": 497
+    },
+    {
+      "Year": 2024,
+      "Month": 7,
+      "Month_Name": "July",
+      "Revenue": 31420281.87,
+      "Orders": 527
+    },
+    {
+      "Year": 2024,
+      "Month": 8,
+      "Month_Name": "August",
+      "Revenue": 29813156.74,
+      "Orders": 537
+    },
+    {
+      "Year": 2024,
+      "Month": 9,
+      "Month_Name": "September",
+      "Revenue": 33796026.79,
+      "Orders": 527
+    },
+    {
+      "Year": 2024,
+      "Month": 10,
+      "Month_Name": "October",
+      "Revenue": 34373180.59,
+      "Orders": 553
+    },
+    {
+      "Year": 2024,
+      "Month": 11,
+      "Month_Name": "November",
+      "Revenue": 28212323.26,
+      "Orders": 504
+    },
+    {
+      "Year": 2024,
+      "Month": 12,
+      "Month_Name": "December",
+      "Revenue": 30448664.84,
+      "Orders": 535
+    }
+  ],
+  "top_10_products": [
+    {
+      "Product_ID": 5,
+      "Product_Name": "Tablets Model B-108",
+      "Category": "Electronics",
+      "Revenue": 20242860.66,
+      "Units": 4518,
+      "Profit": 6890201.25,
+      "Rank": 1
+    },
+    {
+      "Product_ID": 148,
+      "Product_Name": "Snacks Model A-917",
+      "Category": "Food & Beverage",
+      "Revenue": 20189534.32,
+      "Units": 4519,
+      "Profit": 7419164.84,
+      "Rank": 2
+    },
+    {
+      "Product_ID": 23,
+      "Product_Name": "Accessories Model B-836",
+      "Category": "Electronics",
+      "Revenue": 20161610.62,
+      "Units": 4757,
+      "Profit": 7378783.62,
+      "Rank": 3
+    },
+    {
+      "Product_ID": 154,
+      "Product_Name": "Grains Model B-182",
+      "Category": "Food & Beverage",
+      "Revenue": 20029273.3,
+      "Units": 4790,
+      "Profit": 10744720.5,
+      "Rank": 4
+    },
+    {
+      "Product_ID": 132,
+      "Product_Name": "UPS Systems Model B-402",
+      "Category": "Energy",
+      "Revenue": 19947813.81,
+      "Units": 4624,
+      "Profit": 5380730.79,
+      "Rank": 5
+    },
+    {
+      "Product_ID": 64,
+      "Product_Name": "Stationery Model A-317",
+      "Category": "Office Supplies",
+      "Revenue": 19261851.13,
+      "Units": 4906,
+      "Profit": 9566859.23,
+      "Rank": 6
+    },
+    {
+      "Product_ID": 71,
+      "Product_Name": "Printing Model C-296",
+      "Category": "Office Supplies",
+      "Revenue": 19182357.36,
+      "Units": 4432,
+      "Profit": 6242762.21,
+      "Rank": 7
+    },
+    {
+      "Product_ID": 109,
+      "Product_Name": "Pallets Model E-425",
+      "Category": "Logistics",
+      "Revenue": 19105476.04,
+      "Units": 4808,
+      "Profit": 7896633.72,
+      "Rank": 8
+    },
+    {
+      "Product_ID": 137,
+      "Product_Name": "Smart Meters Model A-164",
+      "Category": "Energy",
+      "Revenue": 18473378.96,
+      "Units": 4374,
+      "Profit": 8907003.56,
+      "Rank": 9
+    },
+    {
+      "Product_ID": 32,
+      "Product_Name": "Security Suite Model A-886",
+      "Category": "Software",
+      "Revenue": 18406957.42,
+      "Units": 4162,
+      "Profit": 6292163.81,
+      "Rank": 10
+    }
+  ],
+  "category_performance": [
+    {
+      "Category": "Electronics",
+      "Revenue": 233450189.44,
+      "Cost": 138974685.28,
+      "Profit": 94475504.16,
+      "Units": 97720,
+      "Margin_Pct": 40.47,
+      "Revenue_Share_Pct": 12.64
+    },
+    {
+      "Category": "Office Supplies",
+      "Revenue": 204268362.4,
+      "Cost": 129676929.14,
+      "Profit": 74591433.26,
+      "Units": 82281,
+      "Margin_Pct": 36.52,
+      "Revenue_Share_Pct": 11.06
+    },
+    {
+      "Category": "Healthcare",
+      "Revenue": 200727407.47,
+      "Cost": 130967363.41,
+      "Profit": 69760044.06,
+      "Units": 96342,
+      "Margin_Pct": 34.75,
+      "Revenue_Share_Pct": 10.87
+    },
+    {
+      "Category": "Industrial",
+      "Revenue": 198870886.09,
+      "Cost": 121155583.1,
+      "Profit": 77715302.99,
+      "Units": 84360,
+      "Margin_Pct": 39.08,
+      "Revenue_Share_Pct": 10.77
+    },
+    {
+      "Category": "Energy",
+      "Revenue": 196492318.79,
+      "Cost": 120257632.42,
+      "Profit": 76234686.37,
+      "Units": 72773,
+      "Margin_Pct": 38.8,
+      "Revenue_Share_Pct": 10.64
+    },
+    {
+      "Category": "Apparel",
+      "Revenue": 189095039.06,
+      "Cost": 121587598.97,
+      "Profit": 67507440.09,
+      "Units": 72869,
+      "Margin_Pct": 35.7,
+      "Revenue_Share_Pct": 10.24
+    },
+    {
+      "Category": "Logistics",
+      "Revenue": 180373462.14,
+      "Cost": 109311263.81,
+      "Profit": 71062198.32,
+      "Units": 91660,
+      "Margin_Pct": 39.4,
+      "Revenue_Share_Pct": 9.77
+    },
+    {
+      "Category": "Chemicals",
+      "Revenue": 159901032.47,
+      "Cost": 97638204.17,
+      "Profit": 62262828.3,
+      "Units": 81735,
+      "Margin_Pct": 38.94,
+      "Revenue_Share_Pct": 8.66
+    },
+    {
+      "Category": "Software",
+      "Revenue": 154562667.65,
+      "Cost": 102802640.91,
+      "Profit": 51760026.74,
+      "Units": 65667,
+      "Margin_Pct": 33.49,
+      "Revenue_Share_Pct": 8.37
+    },
+    {
+      "Category": "Food & Beverage",
+      "Revenue": 128644263.23,
+      "Cost": 75216615.25,
+      "Profit": 53427647.98,
+      "Units": 59043,
+      "Margin_Pct": 41.53,
+      "Revenue_Share_Pct": 6.97
+    }
+  ],
+  "regional_performance": [
+    {
+      "Continent": "Europe",
+      "Region_Name": "Europe",
+      "Revenue": 426755358.4,
+      "Profit": 160855731.8,
+      "Orders": 7306,
+      "Margin_Pct": 37.69
+    },
+    {
+      "Continent": "Asia Pacific",
+      "Region_Name": "Asia Pacific",
+      "Revenue": 374015482.8,
+      "Profit": 140834787.58,
+      "Orders": 6361,
+      "Margin_Pct": 37.65
+    },
+    {
+      "Continent": "Latin America",
+      "Region_Name": "Latin America",
+      "Revenue": 281480300.19,
+      "Profit": 106730649.53,
+      "Orders": 4819,
+      "Margin_Pct": 37.92
+    },
+    {
+      "Continent": "Africa",
+      "Region_Name": "Africa",
+      "Revenue": 277605017.98,
+      "Profit": 105446399.74,
+      "Orders": 4741,
+      "Margin_Pct": 37.98
+    },
+    {
+      "Continent": "Americas",
+      "Region_Name": "North America",
+      "Revenue": 267437652.82,
+      "Profit": 102104201.39,
+      "Orders": 4545,
+      "Margin_Pct": 38.18
+    },
+    {
+      "Continent": "Middle East",
+      "Region_Name": "Middle East",
+      "Revenue": 219091816.54,
+      "Profit": 82825342.23,
+      "Orders": 3678,
+      "Margin_Pct": 37.8
+    }
+  ],
+  "top_20_countries": [
+    {
+      "Country": "United States",
+      "Revenue": 125770558.56,
+      "Profit": 48387882.47,
+      "Orders": 2122
+    },
+    {
+      "Country": "India",
+      "Revenue": 82395806.26,
+      "Profit": 31204560.91,
+      "Orders": 1404
+    },
+    {
+      "Country": "Chile",
+      "Revenue": 77282537.78,
+      "Profit": 29167278.97,
+      "Orders": 1339
+    },
+    {
+      "Country": "Singapore",
+      "Revenue": 75377406.62,
+      "Profit": 28384391.78,
+      "Orders": 1243
+    },
+    {
+      "Country": "UAE",
+      "Revenue": 75135729.83,
+      "Profit": 28482614.74,
+      "Orders": 1285
+    },
+    {
+      "Country": "Saudi Arabia",
+      "Revenue": 74319486.4,
+      "Profit": 27930075.75,
+      "Orders": 1239
+    },
+    {
+      "Country": "Netherlands",
+      "Revenue": 74156849.5,
+      "Profit": 28323890.89,
+      "Orders": 1289
+    },
+    {
+      "Country": "South Africa",
+      "Revenue": 73989279.2,
+      "Profit": 27776518.09,
+      "Orders": 1257
+    },
+    {
+      "Country": "Australia",
+      "Revenue": 73539256.31,
+      "Profit": 27305050.99,
+      "Orders": 1315
+    },
+    {
+      "Country": "France",
+      "Revenue": 72936829.69,
+      "Profit": 27439183.29,
+      "Orders": 1242
+    },
+    {
+      "Country": "Germany",
+      "Revenue": 72540513.01,
+      "Profit": 27663637.24,
+      "Orders": 1226
+    },
+    {
+      "Country": "Canada",
+      "Revenue": 72279819.4,
+      "Profit": 27196124.66,
+      "Orders": 1259
+    },
+    {
+      "Country": "Japan",
+      "Revenue": 71429137.99,
+      "Profit": 26743239.91,
+      "Orders": 1214
+    },
+    {
+      "Country": "Kenya",
+      "Revenue": 71333193.55,
+      "Profit": 27116972.6,
+      "Orders": 1256
+    },
+    {
+      "Country": "China",
+      "Revenue": 71273875.61,
+      "Profit": 27197543.99,
+      "Orders": 1185
+    },
+    {
+      "Country": "Brazil",
+      "Revenue": 70755984.5,
+      "Profit": 27440236.91,
+      "Orders": 1215
+    },
+    {
+      "Country": "Italy",
+      "Revenue": 70630689.81,
+      "Profit": 26510796.01,
+      "Orders": 1222
+    },
+    {
+      "Country": "Israel",
+      "Revenue": 69636600.31,
+      "Profit": 26412651.74,
+      "Orders": 1154
+    },
+    {
+      "Country": "Mexico",
+      "Revenue": 69387274.86,
+      "Profit": 26520194.26,
+      "Orders": 1164
+    },
+    {
+      "Country": "Poland",
+      "Revenue": 68754829.19,
+      "Profit": 25549704.57,
+      "Orders": 1198
+    }
+  ],
+  "channel_performance": [
+    {
+      "Sales_Channel": "Direct",
+      "Revenue": 378649949.6,
+      "Orders": 6376,
+      "Avg_Order": 59386.75
+    },
+    {
+      "Sales_Channel": "In-Store",
+      "Revenue": 360612944.96,
+      "Orders": 6265,
+      "Avg_Order": 57559.93
+    },
+    {
+      "Sales_Channel": "Online",
+      "Revenue": 371934051.26,
+      "Orders": 6308,
+      "Avg_Order": 58962.28
+    },
+    {
+      "Sales_Channel": "Partner",
+      "Revenue": 364959731.28,
+      "Orders": 6200,
+      "Avg_Order": 58864.47
+    },
+    {
+      "Sales_Channel": "Wholesale",
+      "Revenue": 370228951.63,
+      "Orders": 6301,
+      "Avg_Order": 58757.17
+    }
+  ]
+}

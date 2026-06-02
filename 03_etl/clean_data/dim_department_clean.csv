@@ -1,0 +1,16 @@
+Department_ID,Department_Name,Division,Head_Of_Dept,Head_Count,Annual_Budget,Budget_Utilized_Pct,Cost_Center
+1,Sales,Revenue,Ms. Smith,26,3836977.25,68.57,CC-1001
+2,Marketing,Revenue,Dr. Santos,46,3545147.69,91.23,CC-1002
+3,Finance,Operations,Dr. Mueller,128,643022.06,63.28,CC-1003
+4,Human Resources,Operations,Dr. Mueller,174,619411.86,66.96,CC-1004
+5,IT,Technology,Ms. Santos,159,2387839.19,75.72,CC-1005
+6,Operations,Operations,Mr. Smith,60,3641627.28,71.91,CC-1006
+7,Supply Chain,Operations,Dr. Johnson,106,959946.24,73.3,CC-1007
+8,Customer Success,Revenue,Mr. Chen,174,1690343.9,61.52,CC-1008
+9,Legal,Support,Mr. Mueller,51,4879020.94,73.25,CC-1009
+10,R&D,Technology,Ms. Chen,180,3283338.89,90.16,CC-1010
+11,Executive,Leadership,Ms. Johnson,200,812998.17,83.14,CC-1011
+12,Procurement,Operations,Mr. Smith,79,4399176.5,73.3,CC-1012
+13,Compliance,Support,Mr. Santos,113,1231943.44,72.43,CC-1013
+14,Business Development,Revenue,Ms. Chen,199,4714945.64,82.68,CC-1014
+15,Analytics,Technology,Ms. Santos,63,2903629.45,68.57,CC-1015

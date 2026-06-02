@@ -1,0 +1,40 @@
+{
+  "task": "Attrition Prediction",
+  "target": "Attrition_Flag",
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "Accuracy": 0.9793,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    {
+      "model": "Random Forest Classifier",
+      "Accuracy": 0.9793,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0
+    },
+    {
+      "model": "XGBoost Classifier",
+      "Accuracy": 0.9673,
+      "Precision": 0.0263,
+      "Recall": 0.0161,
+      "F1": 0.02
+    }
+  ],
+  "best_model": "XGBoost Classifier",
+  "feature_importance_rf": {
+    "Base_Salary": 0.1352,
+    "Performance_Score": 0.1084,
+    "Training_Hours": 0.0868,
+    "Overtime_Hours": 0.1027,
+    "Attendance_Pct": 0.1314,
+    "Satisfaction_Score": 0.0687,
+    "Age": 0.0725,
+    "Job_Level": 0.0319,
+    "Attrition_Risk_Score": 0.135,
+    "Productivity_Index": 0.1274
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "total_revenue": 1846385628.73,
+  "total_cost": 1147588516.46,
+  "gross_profit": 698797112.27,
+  "net_profit_margin_pct": 37.85,
+  "revenue_yoy_growth_pct": 2.65,
+  "total_transactions": 31450,
+  "unique_customers": 4988,
+  "avg_order_value": 58708.61,
+  "channel_revenue": {
+    "Direct": 378649949.59,
+    "In-Store": 360612944.96,
+    "Online": 371934051.26,
+    "Partner": 364959731.28,
+    "Wholesale": 370228951.63
+  },
+  "top_region_id": 13,
+  "attrition_rate_pct": 2.06,
+  "avg_performance_score": 3.26,
+  "avg_base_salary": 55466.44,
+  "inventory_status_summary": {
+    "In Stock": 1892,
+    "Overstock": 355,
+    "Low Stock": 153
+  }
+}

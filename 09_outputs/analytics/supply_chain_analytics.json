@@ -1,0 +1,264 @@
+{
+  "supplier_performance": [
+    {
+      "Supplier_ID": 5,
+      "Supplier_Name": "AfriCom Supply",
+      "Country": "South Africa",
+      "Shipments": 951,
+      "On_Time": 394,
+      "Avg_Delay": 1.38,
+      "Total_Spend": 1394956644.8,
+      "Avg_Defect_Rate": 1.49,
+      "Avg_Fulfillment": 99.52,
+      "OTD_Rate_Pct": 41.43,
+      "Efficiency_Score": 0.7027
+    },
+    {
+      "Supplier_ID": 12,
+      "Supplier_Name": "Eastern European Goods",
+      "Country": "Poland",
+      "Shipments": 1008,
+      "On_Time": 414,
+      "Avg_Delay": 1.38,
+      "Total_Spend": 1503148311.88,
+      "Avg_Defect_Rate": 1.48,
+      "Avg_Fulfillment": 99.53,
+      "OTD_Rate_Pct": 41.07,
+      "Efficiency_Score": 0.7009
+    },
+    {
+      "Supplier_ID": 10,
+      "Supplier_Name": "Midwest Industrial",
+      "Country": "United States",
+      "Shipments": 1035,
+      "On_Time": 422,
+      "Avg_Delay": 1.38,
+      "Total_Spend": 1437257459.77,
+      "Avg_Defect_Rate": 1.51,
+      "Avg_Fulfillment": 99.54,
+      "OTD_Rate_Pct": 40.77,
+      "Efficiency_Score": 0.6993
+    },
+    {
+      "Supplier_ID": 8,
+      "Supplier_Name": "Asian Manufacturing Hub",
+      "Country": "India",
+      "Shipments": 937,
+      "On_Time": 381,
+      "Avg_Delay": 1.36,
+      "Total_Spend": 1377077654.69,
+      "Avg_Defect_Rate": 1.48,
+      "Avg_Fulfillment": 99.56,
+      "OTD_Rate_Pct": 40.66,
+      "Efficiency_Score": 0.6989
+    },
+    {
+      "Supplier_ID": 15,
+      "Supplier_Name": "Nigeria Resources",
+      "Country": "Nigeria",
+      "Shipments": 967,
+      "On_Time": 393,
+      "Avg_Delay": 1.38,
+      "Total_Spend": 1388596541.75,
+      "Avg_Defect_Rate": 1.52,
+      "Avg_Fulfillment": 99.55,
+      "OTD_Rate_Pct": 40.64,
+      "Efficiency_Score": 0.6986
+    },
+    {
+      "Supplier_ID": 2,
+      "Supplier_Name": "Pacific Rim Sources",
+      "Country": "China",
+      "Shipments": 1018,
+      "On_Time": 406,
+      "Avg_Delay": 1.42,
+      "Total_Spend": 1520659108.23,
+      "Avg_Defect_Rate": 1.48,
+      "Avg_Fulfillment": 99.52,
+      "OTD_Rate_Pct": 39.88,
+      "Efficiency_Score": 0.695
+    },
+    {
+      "Supplier_ID": 13,
+      "Supplier_Name": "Japan Precision Parts",
+      "Country": "Japan",
+      "Shipments": 1005,
+      "On_Time": 398,
+      "Avg_Delay": 1.4,
+      "Total_Spend": 1500290459.65,
+      "Avg_Defect_Rate": 1.48,
+      "Avg_Fulfillment": 99.52,
+      "OTD_Rate_Pct": 39.6,
+      "Efficiency_Score": 0.6936
+    },
+    {
+      "Supplier_ID": 11,
+      "Supplier_Name": "Southeast Asia Exports",
+      "Country": "Singapore",
+      "Shipments": 1010,
+      "On_Time": 399,
+      "Avg_Delay": 1.35,
+      "Total_Spend": 1445183140.3,
+      "Avg_Defect_Rate": 1.55,
+      "Avg_Fulfillment": 99.5,
+      "OTD_Rate_Pct": 39.5,
+      "Efficiency_Score": 0.6928
+    },
+    {
+      "Supplier_ID": 1,
+      "Supplier_Name": "GlobalTech Supply",
+      "Country": "Germany",
+      "Shipments": 973,
+      "On_Time": 384,
+      "Avg_Delay": 1.41,
+      "Total_Spend": 1442717503.16,
+      "Avg_Defect_Rate": 1.53,
+      "Avg_Fulfillment": 99.5,
+      "OTD_Rate_Pct": 39.47,
+      "Efficiency_Score": 0.6928
+    },
+    {
+      "Supplier_ID": 7,
+      "Supplier_Name": "Nordic Supply Co",
+      "Country": "Netherlands",
+      "Shipments": 1051,
+      "On_Time": 413,
+      "Avg_Delay": 1.4,
+      "Total_Spend": 1584837710.05,
+      "Avg_Defect_Rate": 1.47,
+      "Avg_Fulfillment": 99.52,
+      "OTD_Rate_Pct": 39.3,
+      "Efficiency_Score": 0.6921
+    },
+    {
+      "Supplier_ID": 9,
+      "Supplier_Name": "Trans-Atlantic Goods",
+      "Country": "United Kingdom",
+      "Shipments": 1027,
+      "On_Time": 403,
+      "Avg_Delay": 1.41,
+      "Total_Spend": 1533663652.38,
+      "Avg_Defect_Rate": 1.49,
+      "Avg_Fulfillment": 99.53,
+      "OTD_Rate_Pct": 39.24,
+      "Efficiency_Score": 0.6917
+    },
+    {
+      "Supplier_ID": 14,
+      "Supplier_Name": "Saudi Components Ltd",
+      "Country": "Saudi Arabia",
+      "Shipments": 1073,
+      "On_Time": 421,
+      "Avg_Delay": 1.37,
+      "Total_Spend": 1534773947.42,
+      "Avg_Defect_Rate": 1.49,
+      "Avg_Fulfillment": 99.54,
+      "OTD_Rate_Pct": 39.24,
+      "Efficiency_Score": 0.6917
+    },
+    {
+      "Supplier_ID": 6,
+      "Supplier_Name": "LatAm Distributors",
+      "Country": "Brazil",
+      "Shipments": 1021,
+      "On_Time": 397,
+      "Avg_Delay": 1.47,
+      "Total_Spend": 1511805242.9,
+      "Avg_Defect_Rate": 1.53,
+      "Avg_Fulfillment": 99.57,
+      "OTD_Rate_Pct": 38.88,
+      "Efficiency_Score": 0.6898
+    },
+    {
+      "Supplier_ID": 4,
+      "Supplier_Name": "Gulf Trade Partners",
+      "Country": "UAE",
+      "Shipments": 971,
+      "On_Time": 370,
+      "Avg_Delay": 1.46,
+      "Total_Spend": 1494637861.72,
+      "Avg_Defect_Rate": 1.49,
+      "Avg_Fulfillment": 99.54,
+      "OTD_Rate_Pct": 38.11,
+      "Efficiency_Score": 0.6861
+    },
+    {
+      "Supplier_ID": 3,
+      "Supplier_Name": "AmeriSupply Corp",
+      "Country": "United States",
+      "Shipments": 953,
+      "On_Time": 348,
+      "Avg_Delay": 1.43,
+      "Total_Spend": 1410221706.25,
+      "Avg_Defect_Rate": 1.54,
+      "Avg_Fulfillment": 99.55,
+      "OTD_Rate_Pct": 36.52,
+      "Efficiency_Score": 0.678
+    }
+  ],
+  "delay_distribution": [
+    {
+      "Delay_Days": 0,
+      "Frequency": 5943
+    },
+    {
+      "Delay_Days": 1,
+      "Frequency": 3648
+    },
+    {
+      "Delay_Days": 2,
+      "Frequency": 2097
+    },
+    {
+      "Delay_Days": 3,
+      "Frequency": 1298
+    },
+    {
+      "Delay_Days": 5,
+      "Frequency": 1225
+    },
+    {
+      "Delay_Days": 4,
+      "Frequency": 789
+    }
+  ],
+  "transport_mode_analysis": [
+    {
+      "Transport_Mode": "Air",
+      "Shipments": 3015,
+      "Avg_Delay": 1.42,
+      "Total_Spend": 4477373815.38
+    },
+    {
+      "Transport_Mode": "Multi-Modal",
+      "Shipments": 3028,
+      "Avg_Delay": 1.37,
+      "Total_Spend": 4423841746.43
+    },
+    {
+      "Transport_Mode": "Rail",
+      "Shipments": 3002,
+      "Avg_Delay": 1.4,
+      "Total_Spend": 4479780845.4
+    },
+    {
+      "Transport_Mode": "Road",
+      "Shipments": 2973,
+      "Avg_Delay": 1.41,
+      "Total_Spend": 4381888550.58
+    },
+    {
+      "Transport_Mode": "Sea",
+      "Shipments": 2982,
+      "Avg_Delay": 1.41,
+      "Total_Spend": 4316941987.18
+    }
+  ],
+  "overall_kpis": {
+    "total_shipments": 15000,
+    "otd_rate_pct": 39.62,
+    "avg_delay_days": 1.4,
+    "total_spend": 22079826944.96,
+    "avg_defect_rate": 1.5
+  }
+}

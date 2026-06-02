@@ -1,0 +1,158 @@
+{
+  "pnl_by_year": [
+    {
+      "Year": 2020,
+      "Revenue": 366121810.05,
+      "Cost": 228276675.77,
+      "Profit": 137845134.28,
+      "Gross_Margin_Pct": 37.65,
+      "Est_EBITDA": 110276107.42,
+      "Est_Net_Profit": 89599337.28
+    },
+    {
+      "Year": 2021,
+      "Revenue": 379383881.54,
+      "Cost": 235798487.99,
+      "Profit": 143585393.56,
+      "Gross_Margin_Pct": 37.85,
+      "Est_EBITDA": 114868314.85,
+      "Est_Net_Profit": 93330505.81
+    },
+    {
+      "Year": 2022,
+      "Revenue": 369817603.98,
+      "Cost": 230601040.12,
+      "Profit": 139216563.86,
+      "Gross_Margin_Pct": 37.64,
+      "Est_EBITDA": 111373251.09,
+      "Est_Net_Profit": 90490766.51
+    },
+    {
+      "Year": 2023,
+      "Revenue": 360756876.06,
+      "Cost": 224336342.66,
+      "Profit": 136420533.4,
+      "Gross_Margin_Pct": 37.82,
+      "Est_EBITDA": 109136426.72,
+      "Est_Net_Profit": 88673346.71
+    },
+    {
+      "Year": 2024,
+      "Revenue": 370305457.09,
+      "Cost": 228575969.92,
+      "Profit": 141729487.17,
+      "Gross_Margin_Pct": 38.27,
+      "Est_EBITDA": 113383589.74,
+      "Est_Net_Profit": 92124166.66
+    }
+  ],
+  "budget_vs_actual": [
+    {
+      "Year": 2020,
+      "Budget": 381714755.61,
+      "Actual": 366121810.05,
+      "Variance": -15592945.56,
+      "Variance_Pct": -4.08
+    },
+    {
+      "Year": 2021,
+      "Budget": 407714445.04,
+      "Actual": 379383881.54,
+      "Variance": -28330563.49,
+      "Variance_Pct": -6.95
+    },
+    {
+      "Year": 2022,
+      "Budget": 395643041.34,
+      "Actual": 369817603.98,
+      "Variance": -25825437.36,
+      "Variance_Pct": -6.53
+    },
+    {
+      "Year": 2023,
+      "Budget": 389708283.81,
+      "Actual": 360756876.06,
+      "Variance": -28951407.75,
+      "Variance_Pct": -7.43
+    },
+    {
+      "Year": 2024,
+      "Budget": 339019420.72,
+      "Actual": 370305457.09,
+      "Variance": 31286036.37,
+      "Variance_Pct": 9.23
+    }
+  ],
+  "profitability_by_category": [
+    {
+      "Category": "Food & Beverage",
+      "Revenue": 128644263.23,
+      "Cost": 75216615.25,
+      "Profit": 53427647.98,
+      "Margin_Pct": 41.53
+    },
+    {
+      "Category": "Electronics",
+      "Revenue": 233450189.44,
+      "Cost": 138974685.28,
+      "Profit": 94475504.16,
+      "Margin_Pct": 40.47
+    },
+    {
+      "Category": "Logistics",
+      "Revenue": 180373462.14,
+      "Cost": 109311263.81,
+      "Profit": 71062198.32,
+      "Margin_Pct": 39.4
+    },
+    {
+      "Category": "Industrial",
+      "Revenue": 198870886.09,
+      "Cost": 121155583.1,
+      "Profit": 77715302.99,
+      "Margin_Pct": 39.08
+    },
+    {
+      "Category": "Chemicals",
+      "Revenue": 159901032.47,
+      "Cost": 97638204.17,
+      "Profit": 62262828.3,
+      "Margin_Pct": 38.94
+    },
+    {
+      "Category": "Energy",
+      "Revenue": 196492318.79,
+      "Cost": 120257632.42,
+      "Profit": 76234686.37,
+      "Margin_Pct": 38.8
+    },
+    {
+      "Category": "Office Supplies",
+      "Revenue": 204268362.4,
+      "Cost": 129676929.14,
+      "Profit": 74591433.26,
+      "Margin_Pct": 36.52
+    },
+    {
+      "Category": "Apparel",
+      "Revenue": 189095039.06,
+      "Cost": 121587598.97,
+      "Profit": 67507440.09,
+      "Margin_Pct": 35.7
+    },
+    {
+      "Category": "Healthcare",
+      "Revenue": 200727407.47,
+      "Cost": 130967363.41,
+      "Profit": 69760044.06,
+      "Margin_Pct": 34.75
+    },
+    {
+      "Category": "Software",
+      "Revenue": 154562667.65,
+      "Cost": 102802640.91,
+      "Profit": 51760026.74,
+      "Margin_Pct": 33.49
+    }
+  ]
+}

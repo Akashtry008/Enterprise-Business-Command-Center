@@ -1,0 +1,225 @@
+{
+  "inventory_status": [
+    {
+      "Status": "In Stock",
+      "Count": 1892,
+      "Pct": 78.83
+    },
+    {
+      "Status": "Overstock",
+      "Count": 355,
+      "Pct": 14.79
+    },
+    {
+      "Status": "Low Stock",
+      "Count": 153,
+      "Pct": 6.38
+    }
+  ],
+  "inventory_by_category": [
+    {
+      "Category": "Apparel",
+      "Avg_Stock": 2394.8,
+      "Total_Value": 928194040.88,
+      "Out_Of_Stock": 0,
+      "Overstock": 29
+    },
+    {
+      "Category": "Chemicals",
+      "Avg_Stock": 2397.88,
+      "Total_Value": 690409633.95,
+      "Out_Of_Stock": 0,
+      "Overstock": 26
+    },
+    {
+      "Category": "Electronics",
+      "Avg_Stock": 2552.74,
+      "Total_Value": 1110014325.45,
+      "Out_Of_Stock": 0,
+      "Overstock": 51
+    },
+    {
+      "Category": "Energy",
+      "Avg_Stock": 2417.8,
+      "Total_Value": 840765416.59,
+      "Out_Of_Stock": 0,
+      "Overstock": 25
+    },
+    {
+      "Category": "Food & Beverage",
+      "Avg_Stock": 2643.46,
+      "Total_Value": 620029514.14,
+      "Out_Of_Stock": 0,
+      "Overstock": 35
+    },
+    {
+      "Category": "Healthcare",
+      "Avg_Stock": 2518.02,
+      "Total_Value": 1017195317.51,
+      "Out_Of_Stock": 0,
+      "Overstock": 41
+    },
+    {
+      "Category": "Industrial",
+      "Avg_Stock": 2398.5,
+      "Total_Value": 892133282.05,
+      "Out_Of_Stock": 0,
+      "Overstock": 36
+    },
+    {
+      "Category": "Logistics",
+      "Avg_Stock": 2477.84,
+      "Total_Value": 706839655.51,
+      "Out_Of_Stock": 0,
+      "Overstock": 43
+    },
+    {
+      "Category": "Office Supplies",
+      "Avg_Stock": 2497.23,
+      "Total_Value": 918437676.12,
+      "Out_Of_Stock": 0,
+      "Overstock": 37
+    },
+    {
+      "Category": "Software",
+      "Avg_Stock": 2576.55,
+      "Total_Value": 822254486.04,
+      "Out_Of_Stock": 0,
+      "Overstock": 32
+    }
+  ],
+  "top_10_by_turnover": [
+    {
+      "Product": "Pharmaceuticals Model E-573",
+      "Avg_Turnover": 8.591360000000002
+    },
+    {
+      "Product": "Accessories Model D-245",
+      "Avg_Turnover": 3.7314545454545454
+    },
+    {
+      "Product": "CRM Software Model B-100",
+      "Avg_Turnover": 2.613957142857143
+    },
+    {
+      "Product": "Processed Foods Model A-953",
+      "Avg_Turnover": 2.526523076923077
+    },
+    {
+      "Product": "Corporate Wear Model B-719",
+      "Avg_Turnover": 1.5174055555555557
+    },
+    {
+      "Product": "Printing Model B-297",
+      "Avg_Turnover": 1.4422055555555555
+    },
+    {
+      "Product": "Containers Model D-394",
+      "Avg_Turnover": 1.3500615384615384
+    },
+    {
+      "Product": "Automation Components Model B-645",
+      "Avg_Turnover": 1.3474181818181818
+    },
+    {
+      "Product": "Furniture Model B-730",
+      "Avg_Turnover": 1.259392307692308
+    },
+    {
+      "Product": "Sensors Model C-832",
+      "Avg_Turnover": 1.178094117647059
+    }
+  ],
+  "warehouse_utilization": [
+    {
+      "Warehouse_Name": "Cairo Middle East Center",
+      "Total_Stock": 459556,
+      "Total_Value": 572495918.25,
+      "Avg_Days_On_Hand": 87.22
+    },
+    {
+      "Warehouse_Name": "Dubai Global Hub",
+      "Total_Stock": 390384,
+      "Total_Value": 564743636.48,
+      "Avg_Days_On_Hand": 94.58
+    },
+    {
+      "Warehouse_Name": "Frankfurt Central Warehouse",
+      "Total_Stock": 450480,
+      "Total_Value": 658857464.72,
+      "Avg_Days_On_Hand": 86.83
+    },
+    {
+      "Warehouse_Name": "Johannesburg African Hub",
+      "Total_Stock": 395966,
+      "Total_Value": 578378560.01,
+      "Avg_Days_On_Hand": 86.46
+    },
+    {
+      "Warehouse_Name": "London Distribution Hub",
+      "Total_Stock": 396743,
+      "Total_Value": 538123471.87,
+      "Avg_Days_On_Hand": 84.84
+    },
+    {
+      "Warehouse_Name": "Los Angeles Fulfillment Hub",
+      "Total_Stock": 418872,
+      "Total_Value": 638724723.38,
+      "Avg_Days_On_Hand": 92.15
+    },
+    {
+      "Warehouse_Name": "Mumbai South Asia Hub",
+      "Total_Stock": 404254,
+      "Total_Value": 578939059.01,
+      "Avg_Days_On_Hand": 94.03
+    },
+    {
+      "Warehouse_Name": "New York Distribution Center",
+      "Total_Stock": 339342,
+      "Total_Value": 483560671.66,
+      "Avg_Days_On_Hand": 82.52
+    },
+    {
+      "Warehouse_Name": "Paris Fulfillment Center",
+      "Total_Stock": 401141,
+      "Total_Value": 618238159.05,
+      "Avg_Days_On_Hand": 87.01
+    },
+    {
+      "Warehouse_Name": "Shanghai Central Depot",
+      "Total_Stock": 397359,
+      "Total_Value": 547102211.17,
+      "Avg_Days_On_Hand": 89.24
+    },
+    {
+      "Warehouse_Name": "Singapore Regional Hub",
+      "Total_Stock": 441536,
+      "Total_Value": 611687392.56,
+      "Avg_Days_On_Hand": 93.04
+    },
+    {
+      "Warehouse_Name": "Sydney Pacific Center",
+      "Total_Stock": 355194,
+      "Total_Value": 510965357.74,
+      "Avg_Days_On_Hand": 97.4
+    },
+    {
+      "Warehouse_Name": "S\u00e3o Paulo Latin Center",
+      "Total_Stock": 387469,
+      "Total_Value": 592395146.0,
+      "Avg_Days_On_Hand": 89.47
+    },
+    {
+      "Warehouse_Name": "Tokyo Distribution Hub",
+      "Total_Stock": 324695,
+      "Total_Value": 492473676.83,
+      "Avg_Days_On_Hand": 91.75
+    },
+    {
+      "Warehouse_Name": "Toronto Logistics Center",
+      "Total_Stock": 403197,
+      "Total_Value": 559587899.51,
+      "Avg_Days_On_Hand": 88.13
+    }
+  ]
+}

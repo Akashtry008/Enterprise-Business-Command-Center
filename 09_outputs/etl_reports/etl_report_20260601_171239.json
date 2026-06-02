@@ -1,0 +1,130 @@
+{
+  "run_timestamp": "2026-06-01T17:12:39.189058",
+  "elapsed_seconds": 3.2,
+  "validation_passed": true,
+  "tables": {
+    "dim_date": {
+      "rows": 2192,
+      "cols": 12
+    },
+    "dim_region": {
+      "rows": 26,
+      "cols": 8
+    },
+    "dim_customer": {
+      "rows": 5000,
+      "cols": 19
+    },
+    "dim_product": {
+      "rows": 190,
+      "cols": 10
+    },
+    "dim_supplier": {
+      "rows": 15,
+      "cols": 13
+    },
+    "dim_warehouse": {
+      "rows": 15,
+      "cols": 10
+    },
+    "dim_department": {
+      "rows": 15,
+      "cols": 8
+    },
+    "dim_employee": {
+      "rows": 3000,
+      "cols": 12
+    },
+    "fact_sales": {
+      "rows": 55000,
+      "cols": 18
+    },
+    "fact_inventory": {
+      "rows": 2400,
+      "cols": 17
+    },
+    "fact_hr": {
+      "rows": 15000,
+      "cols": 17
+    },
+    "fact_supplychain": {
+      "rows": 15000,
+      "cols": 23
+    }
+  },
+  "cleaner_report": {
+    "dim_date": {
+      "original_rows": 2192,
+      "final_rows": 2192,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "dim_region": {
+      "original_rows": 26,
+      "final_rows": 26,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "dim_customer": {
+      "original_rows": 5000,
+      "final_rows": 5000,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "dim_product": {
+      "original_rows": 190,
+      "final_rows": 190,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "dim_supplier": {
+      "original_rows": 15,
+      "final_rows": 15,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "dim_warehouse": {
+      "original_rows": 15,
+      "final_rows": 15,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "dim_department": {
+      "original_rows": 15,
+      "final_rows": 15,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "dim_employee": {
+      "original_rows": 3000,
+      "final_rows": 3000,
+      "duplicates_removed": 0,
+      "nulls_fixed": 2491
+    },
+    "fact_sales": {
+      "original_rows": 55000,
+      "final_rows": 55000,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "fact_inventory": {
+      "original_rows": 2400,
+      "final_rows": 2400,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    },
+    "fact_hr": {
+      "original_rows": 15000,
+      "final_rows": 15000,
+      "duplicates_removed": 0,
+      "nulls_fixed": 14691
+    },
+    "fact_supplychain": {
+      "original_rows": 15000,
+      "final_rows": 15000,
+      "duplicates_removed": 0,
+      "nulls_fixed": 0
+    }
+  },
+  "validation_errors": []
+}

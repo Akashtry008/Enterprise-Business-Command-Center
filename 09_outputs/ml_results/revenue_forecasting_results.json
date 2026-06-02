@@ -1,0 +1,31 @@
+{
+  "task": "Revenue Forecasting",
+  "target": "Revenue",
+  "models": [
+    {
+      "model": "Random Forest Regressor",
+      "MAE": 27088.9847,
+      "RMSE": 36540.5031,
+      "R2": 0.4595
+    },
+    {
+      "model": "XGBoost Regressor",
+      "MAE": 27641.4575,
+      "RMSE": 37329.0561,
+      "R2": 0.436
+    }
+  ],
+  "feature_importance_rf": {
+    "Quantity": 0.6945,
+    "Week": 0.067,
+    "Region_ID": 0.0577,
+    "Category": 0.0543,
+    "Discount_Pct": 0.0302,
+    "Sales_Channel": 0.0292,
+    "Year": 0.0291,
+    "Continent": 0.0186,
+    "Month": 0.0158,
+    "Quarter": 0.0037
+  },
+  "best_model": "Random Forest Regressor"
+}

@@ -1,0 +1,27 @@
+Region_ID,Region_Name,Sub_Region,Country,Country_Code,Continent,Currency,Time_Zone
+1,North America,USA East,United States,USA,Americas,USD,America/New_York
+2,North America,USA West,United States,USA,Americas,USD,America/Los_Angeles
+3,North America,Canada,Canada,CAN,Americas,CAD,America/Toronto
+4,North America,Mexico,Mexico,MEX,Americas,MXN,America/Mexico_City
+5,Europe,Western Europe,United Kingdom,GBR,Europe,GBP,Europe/London
+6,Europe,Western Europe,Germany,DEU,Europe,EUR,Europe/Berlin
+7,Europe,Western Europe,France,FRA,Europe,EUR,Europe/Paris
+8,Europe,Southern Europe,Italy,ITA,Europe,EUR,Europe/Rome
+9,Europe,Northern Europe,Netherlands,NLD,Europe,EUR,Europe/Amsterdam
+10,Europe,Eastern Europe,Poland,POL,Europe,PLN,Europe/Warsaw
+11,Asia Pacific,East Asia,Japan,JPN,Asia Pacific,JPY,Asia/Tokyo
+12,Asia Pacific,East Asia,China,CHN,Asia Pacific,CNY,Asia/Shanghai
+13,Asia Pacific,South Asia,India,IND,Asia Pacific,INR,Asia/Kolkata
+14,Asia Pacific,Southeast Asia,Singapore,SGP,Asia Pacific,SGD,Asia/Singapore
+15,Asia Pacific,Southeast Asia,Australia,AUS,Asia Pacific,AUD,Australia/Sydney
+16,Middle East,Gulf,UAE,ARE,Middle East,AED,Asia/Dubai
+17,Middle East,Gulf,Saudi Arabia,SAU,Middle East,SAR,Asia/Riyadh
+18,Middle East,Levant,Israel,ISR,Middle East,ILS,Asia/Jerusalem
+19,Africa,North Africa,Egypt,EGY,Africa,EGP,Africa/Cairo
+20,Africa,West Africa,Nigeria,NGA,Africa,NGN,Africa/Lagos
+21,Africa,East Africa,Kenya,KEN,Africa,KES,Africa/Nairobi
+22,Africa,South Africa,South Africa,ZAF,Africa,ZAR,Africa/Johannesburg
+23,Latin America,South America,Brazil,BRA,Latin America,BRL,America/Sao_Paulo
+24,Latin America,South America,Argentina,ARG,Latin America,ARS,America/Argentina/Buenos_Aires
+25,Latin America,South America,Colombia,COL,Latin America,COP,America/Bogota
+26,Latin America,Central America,Chile,CHL,Latin America,CLP,America/Santiago

@@ -1,0 +1,16 @@
+Warehouse_ID,Warehouse_Name,Warehouse_Code,Region_ID,Country,City,Capacity_Units,Current_Utilization,Manager_Name,Is_Active
+1,New York Distribution Center,NYC-01,1,United States,New,41066,44.9,Priya Taylor,True
+2,Los Angeles Fulfillment Hub,LAX-01,1,United States,Los,11112,86.32,Maria Rossi,True
+3,Toronto Logistics Center,YYZ-01,3,Canada,Toronto,31634,64.28,Maria Al-Farsi,True
+4,London Distribution Hub,LHR-01,5,United Kingdom,London,8842,48.23,Alex Al-Farsi,True
+5,Frankfurt Central Warehouse,FRA-01,6,Germany,Frankfurt,22380,86.33,Ahmed Zhang,True
+6,Paris Fulfillment Center,CDG-01,7,France,Paris,32722,74.83,Priya Al-Farsi,True
+7,Tokyo Distribution Hub,NRT-01,11,Japan,Tokyo,15144,49.49,Maria Taylor,True
+8,Shanghai Central Depot,PVG-01,12,China,Shanghai,42957,76.79,Alex Zhang,True
+9,Singapore Regional Hub,SIN-01,14,Singapore,Singapore,8746,42.51,Ahmed Kumar,True
+10,Sydney Pacific Center,SYD-01,15,Australia,Sydney,39807,47.87,Priya Taylor,True
+11,Dubai Global Hub,DXB-01,16,UAE,Dubai,17178,43.43,Alex Rossi,True
+12,São Paulo Latin Center,GRU-01,23,Brazil,São,31461,45.99,Priya Rossi,True
+13,Johannesburg African Hub,JNB-01,22,South Africa,Johannesburg,42940,69.73,Priya Taylor,True
+14,Mumbai South Asia Hub,BOM-01,13,India,Mumbai,32474,72.87,Priya Kumar,True
+15,Cairo Middle East Center,CAI-01,19,Egypt,Cairo,25733,86.74,Maria Zhang,True

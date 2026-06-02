@@ -1,0 +1,333 @@
+{
+  "segment_distribution": [
+    {
+      "Segment": "High Value",
+      "Count": 2039,
+      "Pct": 40.78
+    },
+    {
+      "Segment": "VIP",
+      "Count": 1975,
+      "Pct": 39.5
+    },
+    {
+      "Segment": "Medium Value",
+      "Count": 812,
+      "Pct": 16.24
+    },
+    {
+      "Segment": "New",
+      "Count": 143,
+      "Pct": 2.86
+    },
+    {
+      "Segment": "At Risk",
+      "Count": 31,
+      "Pct": 0.62
+    }
+  ],
+  "clv_by_segment": [
+    {
+      "Segment": "At Risk",
+      "Customers": 31,
+      "Avg_CLV": 1338.12,
+      "Total_CLV": 41481.84,
+      "Min_CLV": 564.55,
+      "Max_CLV": 1973.31
+    },
+    {
+      "Segment": "High Value",
+      "Customers": 2039,
+      "Avg_CLV": 100087.87,
+      "Total_CLV": 204079175.95,
+      "Min_CLV": 50040.71,
+      "Max_CLV": 149979.4
+    },
+    {
+      "Segment": "Medium Value",
+      "Customers": 812,
+      "Avg_CLV": 30997.53,
+      "Total_CLV": 25169996.66,
+      "Min_CLV": 10229.01,
+      "Max_CLV": 49978.95
+    },
+    {
+      "Segment": "New",
+      "Customers": 143,
+      "Avg_CLV": 6081.37,
+      "Total_CLV": 869635.67,
+      "Min_CLV": 2003.6,
+      "Max_CLV": 9964.93
+    },
+    {
+      "Segment": "VIP",
+      "Customers": 1975,
+      "Avg_CLV": 199728.1,
+      "Total_CLV": 394463002.12,
+      "Min_CLV": 150005.47,
+      "Max_CLV": 249955.39
+    }
+  ],
+  "top_20_customers": [
+    {
+      "Customer_ID": 3789,
+      "Customer_Name": "Tariq M\u00fcller Inc.",
+      "Segment": "VIP",
+      "Country": "China",
+      "Total_Revenue": 1270079.08,
+      "Total_Orders": 12
+    },
+    {
+      "Customer_ID": 2807,
+      "Customer_Name": "Kenji Smith Ltd",
+      "Segment": "New",
+      "Country": "United Kingdom",
+      "Total_Revenue": 1253535.92,
+      "Total_Orders": 14
+    },
+    {
+      "Customer_ID": 3033,
+      "Customer_Name": "Igor Kumar Ltd",
+      "Segment": "VIP",
+      "Country": "Japan",
+      "Total_Revenue": 1180186.29,
+      "Total_Orders": 10
+    },
+    {
+      "Customer_ID": 4697,
+      "Customer_Name": "Olga M\u00fcller & Co.",
+      "Segment": "VIP",
+      "Country": "United Kingdom",
+      "Total_Revenue": 1164911.24,
+      "Total_Orders": 14
+    },
+    {
+      "Customer_ID": 2747,
+      "Customer_Name": "Tariq Al-Farsi Inc.",
+      "Segment": "High Value",
+      "Country": "Israel",
+      "Total_Revenue": 1162338.34,
+      "Total_Orders": 11
+    },
+    {
+      "Customer_ID": 4976,
+      "Customer_Name": "Kenji Rossi Ltd",
+      "Segment": "High Value",
+      "Country": "Netherlands",
+      "Total_Revenue": 1124382.6,
+      "Total_Orders": 14
+    },
+    {
+      "Customer_ID": 1608,
+      "Customer_Name": "Sofia Patel Inc.",
+      "Segment": "High Value",
+      "Country": "Colombia",
+      "Total_Revenue": 1117165.34,
+      "Total_Orders": 15
+    },
+    {
+      "Customer_ID": 2413,
+      "Customer_Name": "Yuki Garc\u00eda Inc.",
+      "Segment": "Medium Value",
+      "Country": "France",
+      "Total_Revenue": 1106821.48,
+      "Total_Orders": 12
+    },
+    {
+      "Customer_ID": 3255,
+      "Customer_Name": "James Garc\u00eda Inc.",
+      "Segment": "High Value",
+      "Country": "France",
+      "Total_Revenue": 1092658.06,
+      "Total_Orders": 13
+    },
+    {
+      "Customer_ID": 1714,
+      "Customer_Name": "Tariq Garc\u00eda Ltd",
+      "Segment": "VIP",
+      "Country": "Nigeria",
+      "Total_Revenue": 1086839.19,
+      "Total_Orders": 13
+    },
+    {
+      "Customer_ID": 2017,
+      "Customer_Name": "James Nakamura & Co.",
+      "Segment": "High Value",
+      "Country": "India",
+      "Total_Revenue": 1070196.49,
+      "Total_Orders": 13
+    },
+    {
+      "Customer_ID": 2174,
+      "Customer_Name": "Amara Johnson Ltd",
+      "Segment": "Medium Value",
+      "Country": "Saudi Arabia",
+      "Total_Revenue": 1048178.4,
+      "Total_Orders": 12
+    },
+    {
+      "Customer_ID": 3743,
+      "Customer_Name": "James Kumar Inc.",
+      "Segment": "High Value",
+      "Country": "Netherlands",
+      "Total_Revenue": 1042432.84,
+      "Total_Orders": 9
+    },
+    {
+      "Customer_ID": 3389,
+      "Customer_Name": "Carlos Kumar Inc.",
+      "Segment": "High Value",
+      "Country": "Kenya",
+      "Total_Revenue": 1041702.1,
+      "Total_Orders": 9
+    },
+    {
+      "Customer_ID": 4968,
+      "Customer_Name": "Maria Smith & Co.",
+      "Segment": "VIP",
+      "Country": "France",
+      "Total_Revenue": 999576.62,
+      "Total_Orders": 11
+    },
+    {
+      "Customer_ID": 1252,
+      "Customer_Name": "Sofia Santos Inc.",
+      "Segment": "VIP",
+      "Country": "Netherlands",
+      "Total_Revenue": 973140.77,
+      "Total_Orders": 10
+    },
+    {
+      "Customer_ID": 3729,
+      "Customer_Name": "Igor Zhang & Co.",
+      "Segment": "Medium Value",
+      "Country": "China",
+      "Total_Revenue": 969198.95,
+      "Total_Orders": 10
+    },
+    {
+      "Customer_ID": 4267,
+      "Customer_Name": "Tariq Hassan Ltd",
+      "Segment": "High Value",
+      "Country": "South Africa",
+      "Total_Revenue": 967606.0,
+      "Total_Orders": 11
+    },
+    {
+      "Customer_ID": 3753,
+      "Customer_Name": "Aisha Smith Inc.",
+      "Segment": "High Value",
+      "Country": "UAE",
+      "Total_Revenue": 965562.05,
+      "Total_Orders": 14
+    },
+    {
+      "Customer_ID": 599,
+      "Customer_Name": "Emma Diallo & Co.",
+      "Segment": "High Value",
+      "Country": "Argentina",
+      "Total_Revenue": 963368.0,
+      "Total_Orders": 11
+    }
+  ],
+  "rfm_segment_summary": [
+    {
+      "RFM_Segment": "At Risk",
+      "Count": 1011,
+      "Avg_Recency": 608.33,
+      "Avg_Frequency": 3.55,
+      "Avg_Monetary": 169081.17
+    },
+    {
+      "RFM_Segment": "High Value",
+      "Count": 1346,
+      "Avg_Recency": 194.35,
+      "Avg_Frequency": 6.84,
+      "Avg_Monetary": 418611.16
+    },
+    {
+      "RFM_Segment": "Medium Value",
+      "Count": 1450,
+      "Avg_Recency": 295.64,
+      "Avg_Frequency": 5.2,
+      "Avg_Monetary": 284818.76
+    },
+    {
+      "RFM_Segment": "VIP",
+      "Count": 1181,
+      "Avg_Recency": 106.69,
+      "Avg_Frequency": 9.41,
+      "Avg_Monetary": 591877.01
+    }
+  ],
+  "customer_growth": [
+    {
+      "Year": 2019,
+      "New_Customers": 1263,
+      "Cumulative": 1263
+    },
+    {
+      "Year": 2020,
+      "New_Customers": 1237,
+      "Cumulative": 2500
+    },
+    {
+      "Year": 2021,
+      "New_Customers": 1259,
+      "Cumulative": 3759
+    },
+    {
+      "Year": 2022,
+      "New_Customers": 1241,
+      "Cumulative": 5000
+    }
+  ],
+  "revenue_by_industry": [
+    {
+      "Industry": "Manufacturing",
+      "Revenue": 249420155.71,
+      "Customers": 667
+    },
+    {
+      "Industry": "Technology",
+      "Revenue": 237289909.24,
+      "Customers": 637
+    },
+    {
+      "Industry": "Government",
+      "Revenue": 236742321.96,
+      "Customers": 636
+    },
+    {
+      "Industry": "Energy",
+      "Revenue": 236430018.21,
+      "Customers": 647
+    },
+    {
+      "Industry": "Healthcare",
+      "Revenue": 232525493.32,
+      "Customers": 619
+    },
+    {
+      "Industry": "Retail",
+      "Revenue": 223545110.08,
+      "Customers": 599
+    },
+    {
+      "Industry": "Logistics",
+      "Revenue": 223066618.3,
+      "Customers": 606
+    },
+    {
+      "Industry": "Finance",
+      "Revenue": 207366002.76,
+      "Customers": 577
+    }
+  ],
+  "retention_rates": {
+    "2020_to_2021": 72.68,
+    "2021_to_2022": 72.02,
+    "2022_to_2023": 71.14,
+    "2023_to_2024": 71.53
+  }
+}

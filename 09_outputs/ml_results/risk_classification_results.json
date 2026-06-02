@@ -1,0 +1,32 @@
+{
+  "task": "Risk Classification",
+  "labels": [
+    "Low",
+    "Medium",
+    "High"
+  ],
+  "models": [
+    {
+      "model": "Logistic Regression",
+      "Accuracy": 0.9994,
+      "Precision": 1.0,
+      "Recall": 0.9748,
+      "F1": 0.9873
+    },
+    {
+      "model": "Random Forest Classifier",
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    },
+    {
+      "model": "XGBoost Classifier",
+      "Accuracy": 1.0,
+      "Precision": 1.0,
+      "Recall": 1.0,
+      "F1": 1.0
+    }
+  ],
+  "best_model": "Random Forest Classifier"
+}

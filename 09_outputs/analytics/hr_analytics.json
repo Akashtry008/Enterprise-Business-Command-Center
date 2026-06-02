@@ -1,0 +1,192 @@
+{
+  "attrition_by_department": [
+    {
+      "Department_Name": "R&D",
+      "Employees": 193,
+      "Attritions": 27,
+      "Avg_Perf": 3.21,
+      "Avg_Salary": 57275.62,
+      "Avg_Satisfaction": 3.25,
+      "Attrition_Rate_Pct": 13.99
+    },
+    {
+      "Department_Name": "Legal",
+      "Employees": 208,
+      "Attritions": 25,
+      "Avg_Perf": 3.27,
+      "Avg_Salary": 54823.89,
+      "Avg_Satisfaction": 3.23,
+      "Attrition_Rate_Pct": 12.02
+    },
+    {
+      "Department_Name": "Supply Chain",
+      "Employees": 200,
+      "Attritions": 23,
+      "Avg_Perf": 3.29,
+      "Avg_Salary": 55303.57,
+      "Avg_Satisfaction": 3.23,
+      "Attrition_Rate_Pct": 11.5
+    },
+    {
+      "Department_Name": "Sales",
+      "Employees": 195,
+      "Attritions": 22,
+      "Avg_Perf": 3.26,
+      "Avg_Salary": 57108.89,
+      "Avg_Satisfaction": 3.29,
+      "Attrition_Rate_Pct": 11.28
+    },
+    {
+      "Department_Name": "IT",
+      "Employees": 180,
+      "Attritions": 20,
+      "Avg_Perf": 3.24,
+      "Avg_Salary": 49676.67,
+      "Avg_Satisfaction": 3.25,
+      "Attrition_Rate_Pct": 11.11
+    },
+    {
+      "Department_Name": "Human Resources",
+      "Employees": 208,
+      "Attritions": 23,
+      "Avg_Perf": 3.25,
+      "Avg_Salary": 53480.53,
+      "Avg_Satisfaction": 3.26,
+      "Attrition_Rate_Pct": 11.06
+    },
+    {
+      "Department_Name": "Operations",
+      "Employees": 192,
+      "Attritions": 21,
+      "Avg_Perf": 3.31,
+      "Avg_Salary": 58602.8,
+      "Avg_Satisfaction": 3.24,
+      "Attrition_Rate_Pct": 10.94
+    },
+    {
+      "Department_Name": "Business Development",
+      "Employees": 205,
+      "Attritions": 22,
+      "Avg_Perf": 3.25,
+      "Avg_Salary": 57380.79,
+      "Avg_Satisfaction": 3.25,
+      "Attrition_Rate_Pct": 10.73
+    },
+    {
+      "Department_Name": "Compliance",
+      "Employees": 191,
+      "Attritions": 20,
+      "Avg_Perf": 3.24,
+      "Avg_Salary": 58190.29,
+      "Avg_Satisfaction": 3.23,
+      "Attrition_Rate_Pct": 10.47
+    },
+    {
+      "Department_Name": "Finance",
+      "Employees": 197,
+      "Attritions": 20,
+      "Avg_Perf": 3.23,
+      "Avg_Salary": 54769.14,
+      "Avg_Satisfaction": 3.26,
+      "Attrition_Rate_Pct": 10.15
+    },
+    {
+      "Department_Name": "Analytics",
+      "Employees": 211,
+      "Attritions": 21,
+      "Avg_Perf": 3.28,
+      "Avg_Salary": 50701.09,
+      "Avg_Satisfaction": 3.21,
+      "Attrition_Rate_Pct": 9.95
+    },
+    {
+      "Department_Name": "Customer Success",
+      "Employees": 195,
+      "Attritions": 19,
+      "Avg_Perf": 3.26,
+      "Avg_Salary": 57336.94,
+      "Avg_Satisfaction": 3.23,
+      "Attrition_Rate_Pct": 9.74
+    },
+    {
+      "Department_Name": "Executive",
+      "Employees": 206,
+      "Attritions": 17,
+      "Avg_Perf": 3.32,
+      "Avg_Salary": 53091.51,
+      "Avg_Satisfaction": 3.27,
+      "Attrition_Rate_Pct": 8.25
+    },
+    {
+      "Department_Name": "Marketing",
+      "Employees": 221,
+      "Attritions": 18,
+      "Avg_Perf": 3.24,
+      "Avg_Salary": 57741.77,
+      "Avg_Satisfaction": 3.27,
+      "Attrition_Rate_Pct": 8.14
+    },
+    {
+      "Department_Name": "Procurement",
+      "Employees": 198,
+      "Attritions": 11,
+      "Avg_Perf": 3.23,
+      "Avg_Salary": 56484.78,
+      "Avg_Satisfaction": 3.22,
+      "Attrition_Rate_Pct": 5.56
+    }
+  ],
+  "metrics_by_gender": [
+    {
+      "Gender": "Female",
+      "Count": 1152,
+      "Avg_Salary": 57229.6577,
+      "Avg_Perf": 3.2764,
+      "Attrition_Rate": 0.0191,
+      "Attrition_Rate_Pct": 1.91
+    },
+    {
+      "Gender": "Male",
+      "Count": 1252,
+      "Avg_Salary": 54796.0609,
+      "Avg_Perf": 3.2444,
+      "Attrition_Rate": 0.0201,
+      "Attrition_Rate_Pct": 2.01
+    },
+    {
+      "Gender": "Non-Binary",
+      "Count": 596,
+      "Avg_Salary": 53466.6084,
+      "Avg_Perf": 3.2561,
+      "Attrition_Rate": 0.0245,
+      "Attrition_Rate_Pct": 2.45
+    }
+  ],
+  "performance_distribution": [
+    {
+      "Score": 2.0,
+      "Count": 4301
+    },
+    {
+      "Score": 3.0,
+      "Count": 4146
+    },
+    {
+      "Score": 4.0,
+      "Count": 4409
+    },
+    {
+      "Score": 5.0,
+      "Count": 2144
+    }
+  ],
+  "overall_hr_kpis": {
+    "total_employees": 3000,
+    "attrition_rate_pct": 2.06,
+    "avg_performance_score": 3.26,
+    "avg_base_salary": 55466.44,
+    "avg_satisfaction_score": 3.25,
+    "avg_training_hours": 39.8,
+    "avg_attendance_pct": 87.58
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "task": "Profit Prediction",
+  "target": "Profit",
+  "models": [
+    {
+      "model": "Random Forest Regressor",
+      "MAE": 10973.6653,
+      "RMSE": 15311.2416,
+      "R2": 0.4419
+    },
+    {
+      "model": "XGBoost Regressor",
+      "MAE": 11054.5304,
+      "RMSE": 15391.1514,
+      "R2": 0.4361
+    }
+  ],
+  "best_model": "Random Forest Regressor"
+}

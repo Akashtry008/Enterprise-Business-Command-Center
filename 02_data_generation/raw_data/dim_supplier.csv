@@ -1,0 +1,16 @@
+Supplier_ID,Supplier_Name,Country,Region_ID,Contact_Name,Email,Phone,Rating,Lead_Time_Days,Payment_Terms,Is_Preferred,Contract_Start,Contract_End
+1,GlobalTech Supply,Germany,6,Carlos Patel,procurement@globaltech-supply.com,+35-755-4684531,4.2,29,Net 30,False,2018-01-17,2026-11-20
+2,Pacific Rim Sources,China,12,Carlos Santos,procurement@pacific-rim-sources.com,+9-316-6279418,3.0,18,2/10 Net 30,True,2018-11-26,2027-04-15
+3,AmeriSupply Corp,United States,1,Mei Santos,procurement@amerisupply-corp.com,+18-352-5408072,4.4,16,2/10 Net 30,False,2018-03-12,2027-06-06
+4,Gulf Trade Partners,UAE,16,Carlos Wong,procurement@gulf-trade-partners.com,+97-148-2839607,2.9,8,2/10 Net 30,True,2018-07-17,2027-01-26
+5,AfriCom Supply,South Africa,22,Petra Patel,procurement@africom-supply.com,+68-357-1192619,4.2,6,Net 90,True,2018-06-24,2026-04-25
+6,LatAm Distributors,Brazil,23,Aisha Patel,procurement@latam-distributors.com,+21-564-1054447,4.9,26,Net 90,True,2018-04-02,2027-06-04
+7,Nordic Supply Co,Netherlands,9,James Santos,procurement@nordic-supply-co.com,+82-619-4337174,2.9,27,Net 60,True,2018-09-29,2026-01-01
+8,Asian Manufacturing Hub,India,13,Petra Santos,procurement@asian-manufacturing-hub.com,+63-119-2876828,4.8,29,Net 90,False,2018-05-04,2027-08-04
+9,Trans-Atlantic Goods,United Kingdom,5,James Wong,procurement@trans-atlantic-goods.com,+94-597-2161193,4.9,20,Net 60,False,2018-09-01,2027-07-17
+10,Midwest Industrial,United States,1,Mei Santos,procurement@midwest-industrial.com,+68-993-8099076,4.9,20,Net 60,True,2018-07-24,2027-11-19
+11,Southeast Asia Exports,Singapore,14,Aisha Patel,procurement@southeast-asia-exports.com,+67-562-3030113,3.1,5,Net 90,False,2018-10-11,2026-08-24
+12,Eastern European Goods,Poland,10,Petra Mueller,procurement@eastern-european-goods.com,+1-172-1987737,3.1,4,Net 90,False,2018-05-02,2026-10-13
+13,Japan Precision Parts,Japan,11,Carlos Mueller,procurement@japan-precision-parts.com,+70-235-8930103,3.1,18,2/10 Net 30,False,2018-02-19,2027-11-06
+14,Saudi Components Ltd,Saudi Arabia,17,Carlos Santos,procurement@saudi-components-ltd.com,+55-520-8835373,4.7,4,Net 30,False,2018-06-23,2026-04-22
+15,Nigeria Resources,Nigeria,20,Mei Mueller,procurement@nigeria-resources.com,+25-649-8526486,2.9,8,Net 90,False,2018-02-08,2027-03-30
